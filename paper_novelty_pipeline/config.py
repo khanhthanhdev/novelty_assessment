@@ -50,10 +50,10 @@ if not SEMANTIC_SCHOLAR_API_KEYS and SEMANTIC_SCHOLAR_API_KEY:
 # LLM_MODEL_NAME = os.getenv("LLM_MODEL_NAME", "gpt-4o")
 
 # Example vLLM configuration (served via vLLM server):
-LLM_PROVIDER = "openai"  # vLLM is OpenAI-compatible
-LLM_API_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/openai/"
-LLM_MODEL_NAME = "gemini-2.5-flash-lite"
-LLM_API_KEY = "AIzaSyCCUTScvyoGJRjDMA_WhgSy2SmMli1aRv0"  # vLLM doesn't require a key by default
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "openai")
+LLM_API_ENDPOINT = os.getenv("LLM_API_ENDPOINT", "https://generativelanguage.googleapis.com/v1beta/openai/")
+LLM_MODEL_NAME = os.getenv("LLM_MODEL_NAME", "gemini-2.5-flash-lite")
+LLM_API_KEY = os.getenv("LLM_API_KEY")
 
 # Optional: dedicated configuration for Phase 3 taxonomy generation.
 # If any of these are set, taxonomy calls can use a separate key/model/endpoint
@@ -167,4 +167,4 @@ PHASE3_ONE_LINER_MAX_WORDS = int(os.getenv("PHASE3_ONE_LINER_MAX_WORDS", "30"))
 PHASE3_MAX_ABSTRACT_LENGTH = int(os.getenv("PHASE3_MAX_ABSTRACT_LENGTH", "1800"))
 
 # Validation - Bearer token no longer required as OAuth is used
-assert LLM_API_KEY != "your_llm_api_key_here", "Please set LLM_API_KEY environment variable"
+assert LLM_API_KEY, "Please set LLM_API_KEY environment variable"
