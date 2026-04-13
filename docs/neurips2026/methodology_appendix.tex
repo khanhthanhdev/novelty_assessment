@@ -1,0 +1,60 @@
+% NeurIPS 2026 draft: Method appendix details
+% Usage: \input{docs/neurips2026/methodology_appendix.tex}
+
+\section{Implementation and Analysis Details}
+\label{app:impl_details}
+
+\subsection{Core Configuration}
+\label{app:config}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{ll}
+\toprule
+\textbf{Component} & \textbf{Setting} \\
+\midrule
+Task 1 paper text cap & 200{,}000 chars \\
+Task 1 review text cap & 60{,}000 chars \\
+Task 2 retrieval API & Semantic Scholar \\
+Task 2 per-query limit & 10 \\
+Task 2 candidate pool size & top-30 \\
+Task 2 dedup threshold & 0.96 (string similarity) \\
+Task 2 MMR $\lambda$ & 0.7 \\
+Task 3 paper context cap & 12{,}000 chars \\
+Task 3 related text cap & 8{,}000 chars \\
+Task 3 aggregation default & \texttt{top3\_relevance} \\
+Task 3 score range & $\{-2,-1,0,1,2\}$ \\
+\bottomrule
+\end{tabular}
+\caption{Main implementation settings used in the benchmark runs.}
+\label{tab:impl_config}
+\end{table}
+
+\subsection{Benchmarked Outcome Summary}
+\label{app:benchmark_summary}
+
+The multi-conference benchmark (5 conferences, 6 model families) shows:
+\begin{itemize}
+    \item best mean claim-level weighted $\kappa$: SEA ($\approx 0.223$),
+    \item best mean claim-level macro-F1: DeepReview ($\approx 0.332$),
+    \item moderate best-evidence overlap with human labels (BE-Jaccard roughly $0.37$--$0.41$ depending on model pair),
+    \item near-zero pair failure rates after postprocess recomputation.
+\end{itemize}
+
+\subsection{Policy Sensitivity (Max vs Top-3 Relevance)}
+\label{app:policy_sensitivity}
+
+Per-paper paired ablations indicate that \texttt{max} yields consistently larger support-oriented metrics than \texttt{top3\_relevance}. Mean differences (\texttt{max} minus \texttt{top3\_relevance}) are:
+\begin{itemize}
+    \item NS: $+0.161$,
+    \item SR: $+0.351$,
+    \item SSR: $+0.351$.
+\end{itemize}
+This motivates using \texttt{top3\_relevance} as a more conservative default and reporting all policies in sensitivity analyses.
+
+\subsection{Known Limitation}
+\label{app:known_limitation}
+
+In historical outputs, some Task 2 exports omitted \texttt{relevance\_score} in formatted candidate entries.
+When relevance is absent, \texttt{top3\_relevance} falls back to top-3 decisive evidence by $|s_{ij}|$, which is robust but not semantically equivalent to true relevance-weighted aggregation.

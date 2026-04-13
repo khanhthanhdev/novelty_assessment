@@ -1,0 +1,27 @@
+{
+  "models": [
+    "cyclereview",
+    "deepreview",
+    "human",
+    "reviewer2",
+    "sea",
+    "tree"
+  ],
+  "n_papers_common": 0,
+  "phases_evaluated": [
+    1,
+    2,
+    3
+  ],
+  "phase1_extraction": {},
+  "phase2_retrieval": {},
+  "phase3_verification": {},
+  "run_dirs": [
+    "output/full_conf_results/cyclereview/ICLR2026",
+    "output/full_conf_results/deepreview/ICLR2026",
+    "output/full_conf_results/human/ICLR2026",
+    "output/full_conf_results/reviewer2/ICLR2026",
+    "output/full_conf_results/sea/ICLR2026",
+    "output/full_conf_results/tree/ICLR2026"
+  ]
+}

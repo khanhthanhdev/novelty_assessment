@@ -1,0 +1,27 @@
+{
+  "n_papers": 50,
+  "name_a": "iclr2024",
+  "name_b": "iclr2024_SEA",
+  "extraction": {
+    "mean_rouge_l_overlap": 0.1736,
+    "pct_matched_claims": 0.016,
+    "pct_unmatched_claims": 0.984,
+    "disagreement": 0.8264
+  },
+  "retrieval": {
+    "mean_jaccard_30": 0.4286,
+    "pct_papers_overlap_50": 0.38,
+    "disagreement": 0.5714
+  },
+  "judging": {
+    "cohen_kappa": 0.1832,
+    "accuracy": 0.6374,
+    "n_aligned_claims": 171,
+    "disagreement": 0.3626
+  },
+  "attribution": {
+    "extraction_pct": 46.9,
+    "retrieval_pct": 32.5,
+    "judging_pct": 20.6
+  }
+}

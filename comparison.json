@@ -1,0 +1,45 @@
+{
+  "n_papers": 5570,
+  "avg_mean_score_iclr2024": 1.0719,
+  "avg_max_score_iclr2024": 1.7585,
+  "avg_mean_score_iclr2024_granite": 1.7275,
+  "avg_max_score_iclr2024_granite": 1.8449,
+  "avg_mean_score_iclr2024_SEA": 1.3624,
+  "avg_max_score_iclr2024_SEA": 1.7761,
+  "avg_mean_score_iclr2024_gemini": 1.6741,
+  "avg_max_score_iclr2024_gemini": 1.8679,
+  "label_distribution_iclr2024": {
+    "AMBIGUOUS": 146200,
+    "OVERSTATED": 26997,
+    "UNDERSTATED": 35390,
+    "SUPPORTED": 32441,
+    "UNSUPPORTED": 1381
+  },
+  "label_distribution_iclr2024_granite": {
+    "AMBIGUOUS": 67779,
+    "UNDERSTATED": 11729,
+    "SUPPORTED": 51024,
+    "OVERSTATED": 9471,
+    "UNSUPPORTED": 399
+  },
+  "label_distribution_iclr2024_SEA": {
+    "OVERSTATED": 17497,
+    "UNDERSTATED": 17716,
+    "SUPPORTED": 33352,
+    "AMBIGUOUS": 81828,
+    "UNSUPPORTED": 539
+  },
+  "label_distribution_iclr2024_gemini": {
+    "OVERSTATED": 14364,
+    "SUPPORTED": 61642,
+    "UNDERSTATED": 13720,
+    "AMBIGUOUS": 89115,
+    "UNSUPPORTED": 409
+  },
+  "avg_diff_mean_iclr2024_granite": 0.6556,
+  "avg_diff_max_iclr2024_granite": 0.0864,
+  "avg_diff_mean_iclr2024_SEA": 0.2905,
+  "avg_diff_max_iclr2024_SEA": 0.0176,
+  "avg_diff_mean_iclr2024_gemini": 0.6022,
+  "avg_diff_max_iclr2024_gemini": 0.1093
+}
