@@ -1,0 +1,6631 @@
+{
+  "n_papers": 200,
+  "policies": {
+    "max": {
+      "avg_ns": 0.9416,
+      "avg_sr": 0.9416,
+      "avg_ssr": 0.9416,
+      "avg_mean_score": 1.8563
+    },
+    "mean": {
+      "avg_ns": 0.7189,
+      "avg_sr": 0.5562,
+      "avg_ssr": 0.2908,
+      "avg_mean_score": 0.9655
+    },
+    "weighted": {
+      "avg_ns": 0.719,
+      "avg_sr": 0.5562,
+      "avg_ssr": 0.2908,
+      "avg_mean_score": 0.9658
+    },
+    "top3_relevance": {
+      "avg_ns": 0.7716,
+      "avg_sr": 0.5667,
+      "avg_ssr": 0.5667,
+      "avg_mean_score": 1.1763
+    }
+  },
+  "per_paper": [
+    {
+      "paper_id": "0OdIwdiFb7",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.2456,
+          "max_score": 0.9474,
+          "ns": 0.5614,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.2456,
+          "max_score": 0.9474,
+          "ns": 0.5614,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 2.0,
+          "ns": 0.6667,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        }
+      }
+    },
+    {
+      "paper_id": "0UStwLPcQi",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2222,
+          "max_score": 2.0,
+          "ns": 0.8056,
+          "sr": 0.6667,
+          "ssr": 0.3333
+        },
+        "weighted": {
+          "mean_score": 1.2639,
+          "max_score": 2.0,
+          "ns": 0.816,
+          "sr": 0.6667,
+          "ssr": 0.3333
+        },
+        "top3_relevance": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "0YZHfUmsJv",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.9091,
+          "max_score": 1.2727,
+          "ns": 0.7273,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.9091,
+          "max_score": 1.2727,
+          "ns": 0.7273,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "1Ct7Y3jsBx",
+      "policies": {
+        "max": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        },
+        "mean": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        },
+        "weighted": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        }
+      }
+    },
+    {
+      "paper_id": "1QZMWVrgsU",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.5556,
+          "max_score": 1.5556,
+          "ns": 0.8889,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.5556,
+          "max_score": 1.5556,
+          "ns": 0.8889,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "26JsumCG0z",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.6071,
+          "max_score": 1.25,
+          "ns": 0.6518,
+          "sr": 0.4286,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.6071,
+          "max_score": 1.25,
+          "ns": 0.6518,
+          "sr": 0.4286,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -0.0952,
+          "max_score": 2.0,
+          "ns": 0.4762,
+          "sr": 0.2857,
+          "ssr": 0.2857
+        }
+      }
+    },
+    {
+      "paper_id": "2GmDdhBdDk",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.6111,
+          "max_score": 1.8333,
+          "ns": 0.6528,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.6471,
+          "max_score": 1.9412,
+          "ns": 0.6618,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 2.0,
+          "ns": 0.6667,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "2GmXJnyNM4",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "2UpXNbZDyt",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.5238,
+          "max_score": 1.8095,
+          "ns": 0.881,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.5238,
+          "max_score": 1.8095,
+          "ns": 0.881,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "36hVB7DEB0",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.4167,
+          "ssr": 0.4167
+        },
+        "weighted": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.4167,
+          "ssr": 0.4167
+        },
+        "top3_relevance": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.4167,
+          "ssr": 0.4167
+        }
+      }
+    },
+    {
+      "paper_id": "3TGUvHmZ2v",
+      "policies": {
+        "max": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.8
+        },
+        "mean": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.8
+        },
+        "weighted": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.8
+        },
+        "top3_relevance": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "4AmFA0qNQ2",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.5,
+          "max_score": 2.0,
+          "ns": 0.875,
+          "sr": 0.75,
+          "ssr": 0.75
+        },
+        "weighted": {
+          "mean_score": 1.5,
+          "max_score": 2.0,
+          "ns": 0.875,
+          "sr": 0.75,
+          "ssr": 0.75
+        },
+        "top3_relevance": {
+          "mean_score": 1.5,
+          "max_score": 2.0,
+          "ns": 0.875,
+          "sr": 0.75,
+          "ssr": 0.75
+        }
+      }
+    },
+    {
+      "paper_id": "4EYwwVuhtG",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "4HQaMUYWAT",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "4SzmiJv2ew",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "4d2dwJN4v1",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.5053,
+          "max_score": 0.9474,
+          "ns": 0.6263,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.5011,
+          "max_score": 0.9474,
+          "ns": 0.6253,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.4,
+          "max_score": 0.6667,
+          "ns": 0.6,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "4skvLszxZ1",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "51SFypI0J8",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0,
+          "max_score": 1.5294,
+          "ns": 0.75,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.0,
+          "max_score": 1.5294,
+          "ns": 0.75,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "5IpVe9PH14",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "5zwF1GizFa",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "6BHa4AJVSM",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -1.3623,
+          "max_score": -1.1304,
+          "ns": 0.1594,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -1.3623,
+          "max_score": -1.1304,
+          "ns": 0.1594,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -1.5556,
+          "max_score": -0.6667,
+          "ns": 0.1111,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "6MZz9eJUnD",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 1.0,
+          "ssr": 0.5
+        },
+        "weighted": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 1.0,
+          "ssr": 0.5
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "6Uh73Wl8Je",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.2,
+          "max_score": 0.5,
+          "ns": 0.45,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.2,
+          "max_score": 0.5,
+          "ns": 0.45,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -0.4,
+          "max_score": 0.6667,
+          "ns": 0.4,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "6gX4rP6QJW",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0222,
+          "max_score": 2.0,
+          "ns": 0.7556,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        },
+        "weighted": {
+          "mean_score": 1.0222,
+          "max_score": 2.0,
+          "ns": 0.7556,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "6kGTxbn4Qf",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.3846,
+          "max_score": 0.6154,
+          "ns": 0.5962,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.4012,
+          "max_score": 0.6486,
+          "ns": 0.6003,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "6pNp7to8kW",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.2222,
+          "max_score": 0.2222,
+          "ns": 0.5556,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.2222,
+          "max_score": 0.2222,
+          "ns": 0.5556,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "70voOlSPos",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.8,
+          "max_score": 2.0,
+          "ns": 0.7,
+          "sr": 0.4,
+          "ssr": 0.4
+        },
+        "weighted": {
+          "mean_score": 0.8,
+          "max_score": 2.0,
+          "ns": 0.7,
+          "sr": 0.4,
+          "ssr": 0.4
+        },
+        "top3_relevance": {
+          "mean_score": 0.8,
+          "max_score": 2.0,
+          "ns": 0.7,
+          "sr": 0.4,
+          "ssr": 0.4
+        }
+      }
+    },
+    {
+      "paper_id": "73mDARqOtQ",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2,
+          "max_score": 1.2,
+          "ns": 0.8,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2,
+          "max_score": 1.2,
+          "ns": 0.8,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "79O2XccGXZ",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.2,
+          "max_score": 1.0,
+          "ns": 0.55,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.2,
+          "max_score": 1.0,
+          "ns": 0.55,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.4,
+          "max_score": 2.0,
+          "ns": 0.6,
+          "sr": 0.4,
+          "ssr": 0.4
+        }
+      }
+    },
+    {
+      "paper_id": "7UqNM85dD6",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.6286,
+          "max_score": 1.4286,
+          "ns": 0.6571,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.6286,
+          "max_score": 1.4286,
+          "ns": 0.6571,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.9333,
+          "max_score": 2.0,
+          "ns": 0.7333,
+          "sr": 0.4,
+          "ssr": 0.4
+        }
+      }
+    },
+    {
+      "paper_id": "7qvYLnJDRd",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2727,
+          "max_score": 1.2727,
+          "ns": 0.8182,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2727,
+          "max_score": 1.2727,
+          "ns": 0.8182,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "8n6CY3zsJo",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.9231,
+          "max_score": 1.0769,
+          "ns": 0.7308,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.9231,
+          "max_score": 1.0769,
+          "ns": 0.7308,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "90ghmFUwIT",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.8308,
+          "max_score": 1.3846,
+          "ns": 0.7077,
+          "sr": 0.6,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.8308,
+          "max_score": 1.3846,
+          "ns": 0.7077,
+          "sr": 0.6,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.4,
+          "max_score": 2.0,
+          "ns": 0.6,
+          "sr": 0.2,
+          "ssr": 0.2
+        }
+      }
+    },
+    {
+      "paper_id": "BL7WMLJKZM",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "BUONdewsBa",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.8235,
+          "max_score": 1.2941,
+          "ns": 0.7059,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.8235,
+          "max_score": 1.2941,
+          "ns": 0.7059,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        }
+      }
+    },
+    {
+      "paper_id": "BkrIQPREkn",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2273,
+          "max_score": 1.6364,
+          "ns": 0.8068,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2273,
+          "max_score": 1.6364,
+          "ns": 0.8068,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.6667,
+          "max_score": 2.0,
+          "ns": 0.9167,
+          "sr": 0.75,
+          "ssr": 0.75
+        }
+      }
+    },
+    {
+      "paper_id": "C5Jj3QKQav",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.6,
+          "max_score": 2.0,
+          "ns": 0.9,
+          "sr": 1.0,
+          "ssr": 0.5
+        },
+        "weighted": {
+          "mean_score": 1.6,
+          "max_score": 2.0,
+          "ns": 0.9,
+          "sr": 1.0,
+          "ssr": 0.5
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "C7XmEByCFv",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.8095,
+          "max_score": 2.0,
+          "ns": 0.9524,
+          "sr": 0.8571,
+          "ssr": 0.8571
+        },
+        "weighted": {
+          "mean_score": 1.8095,
+          "max_score": 2.0,
+          "ns": 0.9524,
+          "sr": 0.8571,
+          "ssr": 0.8571
+        },
+        "top3_relevance": {
+          "mean_score": 1.8095,
+          "max_score": 2.0,
+          "ns": 0.9524,
+          "sr": 0.8571,
+          "ssr": 0.8571
+        }
+      }
+    },
+    {
+      "paper_id": "CUJcSQ19ao",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2,
+          "max_score": 1.8,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2,
+          "max_score": 1.8,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "Cf0N07E1vu",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "Ck6WljG6ZM",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2,
+          "max_score": 1.2,
+          "ns": 0.8,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2,
+          "max_score": 1.2,
+          "ns": 0.8,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "DmH4HHVb3y",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.2,
+          "max_score": 0.25,
+          "ns": 0.45,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.2,
+          "max_score": 0.25,
+          "ns": 0.45,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 2.0,
+          "ns": 0.6667,
+          "sr": 0.2,
+          "ssr": 0.2
+        }
+      }
+    },
+    {
+      "paper_id": "EBNgREMoVD",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        },
+        "weighted": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "EMQfiikGRJ",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2174,
+          "max_score": 1.4783,
+          "ns": 0.8043,
+          "sr": 0.75,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2174,
+          "max_score": 1.4783,
+          "ns": 0.8043,
+          "sr": 0.75,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.25,
+          "ssr": 0.25
+        }
+      }
+    },
+    {
+      "paper_id": "EvIwwGYTLc",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "F08lzoBgad",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        },
+        "weighted": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        },
+        "top3_relevance": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "Fvq9ogLnLN",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.1538,
+          "max_score": 1.0769,
+          "ns": 0.5385,
+          "sr": 0.4,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.1538,
+          "max_score": 1.0769,
+          "ns": 0.5385,
+          "sr": 0.4,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.4,
+          "max_score": 2.0,
+          "ns": 0.6,
+          "sr": 0.2,
+          "ssr": 0.2
+        }
+      }
+    },
+    {
+      "paper_id": "GFpjO8S8Po",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0476,
+          "max_score": 1.619,
+          "ns": 0.7619,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.0476,
+          "max_score": 1.619,
+          "ns": 0.7619,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "GFsMJKt9Kp",
+      "policies": {
+        "max": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "GhTdNOMfOD",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.873,
+          "max_score": 2.0,
+          "ns": 0.9683,
+          "sr": 1.0,
+          "ssr": 0.6667
+        },
+        "weighted": {
+          "mean_score": 1.873,
+          "max_score": 2.0,
+          "ns": 0.9683,
+          "sr": 1.0,
+          "ssr": 0.6667
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "Gn6L4QRKf7",
+      "policies": {
+        "max": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "Go0DdhjATH",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.1333,
+          "max_score": 2.0,
+          "ns": 0.5333,
+          "sr": 0.4,
+          "ssr": 0.4
+        },
+        "weighted": {
+          "mean_score": 0.1333,
+          "max_score": 2.0,
+          "ns": 0.5333,
+          "sr": 0.4,
+          "ssr": 0.4
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 2.0,
+          "ns": 0.6667,
+          "sr": 0.4,
+          "ssr": 0.4
+        }
+      }
+    },
+    {
+      "paper_id": "HlRUGC5ork",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.8,
+          "ssr": 0.2
+        },
+        "weighted": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.8,
+          "ssr": 0.2
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 2.0,
+          "ns": 0.6667,
+          "sr": 0.2,
+          "ssr": 0.2
+        }
+      }
+    },
+    {
+      "paper_id": "I1OHPb4zWo",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "IKCfxWtTsu",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.6667,
+          "max_score": 2.0,
+          "ns": 0.9167,
+          "sr": 1.0,
+          "ssr": 0.6667
+        },
+        "weighted": {
+          "mean_score": 1.6667,
+          "max_score": 2.0,
+          "ns": 0.9167,
+          "sr": 1.0,
+          "ssr": 0.6667
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "IQ4V1yRCJv",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.3846,
+          "max_score": -0.1538,
+          "ns": 0.4038,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.4012,
+          "max_score": -0.1538,
+          "ns": 0.3997,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "IYLNdCII48",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.9091,
+          "max_score": 0.9091,
+          "ns": 0.7273,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.9091,
+          "max_score": 0.9091,
+          "ns": 0.7273,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "IfWKVF6LfY",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.4667,
+          "max_score": 1.4667,
+          "ns": 0.8667,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.4667,
+          "max_score": 1.4667,
+          "ns": 0.8667,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "JAcOYCqNo9",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.84,
+          "max_score": 2.0,
+          "ns": 0.96,
+          "sr": 1.0,
+          "ssr": 0.8
+        },
+        "weighted": {
+          "mean_score": 1.84,
+          "max_score": 2.0,
+          "ns": 0.96,
+          "sr": 1.0,
+          "ssr": 0.8
+        },
+        "top3_relevance": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "Jf8MPTOpLc",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "K2CckZjNy0",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.5385,
+          "max_score": 1.3846,
+          "ns": 0.6346,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.5385,
+          "max_score": 1.3846,
+          "ns": 0.6346,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.75,
+          "ssr": 0.75
+        }
+      }
+    },
+    {
+      "paper_id": "K4GaB4fdIq",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.6667,
+          "max_score": 1.0,
+          "ns": 0.6667,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.6667,
+          "max_score": 1.0,
+          "ns": 0.6667,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        }
+      }
+    },
+    {
+      "paper_id": "KPRIwWhqAZ",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.1333,
+          "max_score": 0.4,
+          "ns": 0.4667,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.1333,
+          "max_score": 0.4,
+          "ns": 0.4667,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "LCbHsdtvOR",
+      "policies": {
+        "max": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "LO7ciRpjI5",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.1111,
+          "max_score": 0.1111,
+          "ns": 0.5278,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.1154,
+          "max_score": 0.1154,
+          "ns": 0.5288,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "LwQGRGJTHw",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.6667,
+          "max_score": 2.0,
+          "ns": 0.9167,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        },
+        "weighted": {
+          "mean_score": 1.6667,
+          "max_score": 2.0,
+          "ns": 0.9167,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        },
+        "top3_relevance": {
+          "mean_score": 1.6667,
+          "max_score": 2.0,
+          "ns": 0.9167,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        }
+      }
+    },
+    {
+      "paper_id": "M9keJ0Jy3J",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.7879,
+          "max_score": 1.2727,
+          "ns": 0.697,
+          "sr": 0.3333,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.7879,
+          "max_score": 1.2727,
+          "ns": 0.697,
+          "sr": 0.3333,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        }
+      }
+    },
+    {
+      "paper_id": "MJ2iChsvhs",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "MaP5KdgbID",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.2519,
+          "max_score": 0.963,
+          "ns": 0.563,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.2519,
+          "max_score": 0.963,
+          "ns": 0.563,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -0.1333,
+          "max_score": 0.6667,
+          "ns": 0.4667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "MkCnPNOLMk",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.7778,
+          "max_score": 1.7778,
+          "ns": 0.9444,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.7778,
+          "max_score": 1.7778,
+          "ns": 0.9444,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "Mlmpf4Izrj",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "NIe74CY9lk",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.5152,
+          "max_score": 2.0,
+          "ns": 0.8788,
+          "sr": 0.6667,
+          "ssr": 0.3333
+        },
+        "weighted": {
+          "mean_score": 1.5152,
+          "max_score": 2.0,
+          "ns": 0.8788,
+          "sr": 0.6667,
+          "ssr": 0.3333
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "NjOAQ2nJuL",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "O6q2BHK1BL",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.44,
+          "max_score": 2.0,
+          "ns": 0.86,
+          "sr": 0.8,
+          "ssr": 0.6
+        },
+        "weighted": {
+          "mean_score": 1.44,
+          "max_score": 2.0,
+          "ns": 0.86,
+          "sr": 0.8,
+          "ssr": 0.6
+        },
+        "top3_relevance": {
+          "mean_score": 1.4667,
+          "max_score": 2.0,
+          "ns": 0.8667,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "OJ6WE7F8tK",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.0606,
+          "max_score": 0.5455,
+          "ns": 0.4848,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.0606,
+          "max_score": 0.5455,
+          "ns": 0.4848,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.2222,
+          "max_score": 0.6667,
+          "ns": 0.5556,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "OXIIRxwJwx",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 1.0,
+          "ssr": 0.2
+        },
+        "weighted": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 1.0,
+          "ssr": 0.2
+        },
+        "top3_relevance": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "OZSXYeqpI1",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "OcBAd0JPxv",
+      "policies": {
+        "max": {
+          "mean_score": -2.0,
+          "max_score": -2.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "mean": {
+          "mean_score": -2.0,
+          "max_score": -2.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -2.0,
+          "max_score": -2.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -2.0,
+          "max_score": -2.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "OmfdOTVfWI",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.3333,
+          "max_score": 1.0,
+          "ns": 0.5833,
+          "sr": 0.3333,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.3333,
+          "max_score": 1.0,
+          "ns": 0.5833,
+          "sr": 0.3333,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.2222,
+          "max_score": 0.6667,
+          "ns": 0.5556,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "P0zvNhHGG9",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.5,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.5,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -0.6667,
+          "max_score": -0.6667,
+          "ns": 0.3333,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "Pokj70ZAxJ",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0769,
+          "max_score": 2.0,
+          "ns": 0.7692,
+          "sr": 0.5,
+          "ssr": 0.25
+        },
+        "weighted": {
+          "mean_score": 1.0769,
+          "max_score": 2.0,
+          "ns": 0.7692,
+          "sr": 0.5,
+          "ssr": 0.25
+        },
+        "top3_relevance": {
+          "mean_score": 1.6667,
+          "max_score": 2.0,
+          "ns": 0.9167,
+          "sr": 0.75,
+          "ssr": 0.75
+        }
+      }
+    },
+    {
+      "paper_id": "PqDvTWdQwm",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.3636,
+          "max_score": 1.8182,
+          "ns": 0.8409,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.3636,
+          "max_score": 1.8182,
+          "ns": 0.8409,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "Q3rGQUGgWo",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0303,
+          "max_score": 2.0,
+          "ns": 0.7576,
+          "sr": 0.6667,
+          "ssr": 0.3333
+        },
+        "weighted": {
+          "mean_score": 1.0303,
+          "max_score": 2.0,
+          "ns": 0.7576,
+          "sr": 0.6667,
+          "ssr": 0.3333
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        }
+      }
+    },
+    {
+      "paper_id": "QqVZ28qems",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.85,
+          "max_score": 1.8,
+          "ns": 0.7125,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.8821,
+          "max_score": 1.9286,
+          "ns": 0.7205,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "Qu3jbojB5Q",
+      "policies": {
+        "max": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "QvqnPVGWAN",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.2667,
+          "max_score": 0.8889,
+          "ns": 0.5667,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.2667,
+          "max_score": 0.8889,
+          "ns": 0.5667,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.1333,
+          "max_score": 0.6667,
+          "ns": 0.5333,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "Rc7y9HFC34",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.8,
+          "max_score": 2.0,
+          "ns": 0.7,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        },
+        "weighted": {
+          "mean_score": 0.841,
+          "max_score": 2.0,
+          "ns": 0.7103,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "S2XD3gIgzc",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        },
+        "weighted": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        },
+        "top3_relevance": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "So6DMbeAak",
+      "policies": {
+        "max": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        },
+        "mean": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        },
+        "weighted": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.8333,
+          "ssr": 0.8333
+        }
+      }
+    },
+    {
+      "paper_id": "SyQPiZJVWY",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2,
+          "max_score": 1.2,
+          "ns": 0.8,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2,
+          "max_score": 1.2,
+          "ns": 0.8,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "T2ujAPFA4C",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.5,
+          "ssr": 0.5
+        },
+        "weighted": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.5,
+          "ssr": 0.5
+        },
+        "top3_relevance": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "Tv2JDGw920",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.5909,
+          "max_score": 1.2727,
+          "ns": 0.3523,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.6063,
+          "max_score": 1.2727,
+          "ns": 0.3484,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -0.1333,
+          "max_score": 0.6667,
+          "ns": 0.4667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "UCn7dyYa4h",
+      "policies": {
+        "max": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.75,
+          "ssr": 0.75
+        },
+        "mean": {
+          "mean_score": 0.5,
+          "max_score": 2.0,
+          "ns": 0.625,
+          "sr": 0.5,
+          "ssr": 0.5
+        },
+        "weighted": {
+          "mean_score": 0.5,
+          "max_score": 2.0,
+          "ns": 0.625,
+          "sr": 0.5,
+          "ssr": 0.5
+        },
+        "top3_relevance": {
+          "mean_score": 0.5,
+          "max_score": 2.0,
+          "ns": 0.625,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "UWXB0MJ43M",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.4,
+          "max_score": 2.0,
+          "ns": 0.85,
+          "sr": 0.75,
+          "ssr": 0.5
+        },
+        "weighted": {
+          "mean_score": 1.4,
+          "max_score": 2.0,
+          "ns": 0.85,
+          "sr": 0.75,
+          "ssr": 0.5
+        },
+        "top3_relevance": {
+          "mean_score": 1.6667,
+          "max_score": 2.0,
+          "ns": 0.9167,
+          "sr": 0.75,
+          "ssr": 0.75
+        }
+      }
+    },
+    {
+      "paper_id": "Uc0dTE2Wox",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.4667,
+          "max_score": 2.0,
+          "ns": 0.8667,
+          "sr": 0.6,
+          "ssr": 0.6
+        },
+        "weighted": {
+          "mean_score": 1.4667,
+          "max_score": 2.0,
+          "ns": 0.8667,
+          "sr": 0.6,
+          "ssr": 0.6
+        },
+        "top3_relevance": {
+          "mean_score": 1.4667,
+          "max_score": 2.0,
+          "ns": 0.8667,
+          "sr": 0.6,
+          "ssr": 0.6
+        }
+      }
+    },
+    {
+      "paper_id": "UeB3Hdrhda",
+      "policies": {
+        "max": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "UvwWrUV1JV",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "UycrIxt96b",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 1.0,
+          "ns": 0.5,
+          "sr": 0.25,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 1.0,
+          "ns": 0.5,
+          "sr": 0.25,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.6667,
+          "max_score": 2.0,
+          "ns": 0.9167,
+          "sr": 0.75,
+          "ssr": 0.75
+        }
+      }
+    },
+    {
+      "paper_id": "VkqKOc0j9w",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.88,
+          "max_score": 1.4667,
+          "ns": 0.72,
+          "sr": 0.4,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.88,
+          "max_score": 1.4667,
+          "ns": 0.72,
+          "sr": 0.4,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.4,
+          "ssr": 0.4
+        }
+      }
+    },
+    {
+      "paper_id": "VsJ1K2HV3k",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.4,
+          "max_score": 0.25,
+          "ns": 0.4,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.4,
+          "max_score": 0.25,
+          "ns": 0.4,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -0.6667,
+          "max_score": 0.6667,
+          "ns": 0.3333,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "W2tWu0aikL",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.9048,
+          "max_score": 2.0,
+          "ns": 0.9762,
+          "sr": 1.0,
+          "ssr": 0.6667
+        },
+        "weighted": {
+          "mean_score": 1.9048,
+          "max_score": 2.0,
+          "ns": 0.9762,
+          "sr": 1.0,
+          "ssr": 0.6667
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "WGXb7UdvTX",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.4,
+          "max_score": 2.0,
+          "ns": 0.85,
+          "sr": 0.75,
+          "ssr": 0.25
+        },
+        "weighted": {
+          "mean_score": 1.4,
+          "max_score": 2.0,
+          "ns": 0.85,
+          "sr": 0.75,
+          "ssr": 0.25
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "WH3ZRH2jno",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 1.2,
+          "ns": 0.5,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 1.2,
+          "ns": 0.5,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.6667,
+          "ns": 0.5,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "WxY61MmHYo",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "X9vBykZVYg",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.25,
+          "max_score": 1.5,
+          "ns": 0.8125,
+          "sr": 0.8,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.25,
+          "max_score": 1.5,
+          "ns": 0.8125,
+          "sr": 0.8,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "XlRIub1r5s",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "XyudeZXHn3",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2381,
+          "max_score": 1.4286,
+          "ns": 0.8095,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2381,
+          "max_score": 1.4286,
+          "ns": 0.8095,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "YucuAuXMpT",
+      "policies": {
+        "max": {
+          "mean_score": 0.0,
+          "max_score": 2.0,
+          "ns": 0.5,
+          "sr": 0.5,
+          "ssr": 0.5
+        },
+        "mean": {
+          "mean_score": -1.7,
+          "max_score": -1.4,
+          "ns": 0.075,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -1.75,
+          "max_score": -1.5,
+          "ns": 0.0625,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -2.0,
+          "max_score": -2.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "Z9Xugry05b",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.4286,
+          "max_score": 2.0,
+          "ns": 0.8571,
+          "sr": 0.6,
+          "ssr": 0.4
+        },
+        "weighted": {
+          "mean_score": 1.4286,
+          "max_score": 2.0,
+          "ns": 0.8571,
+          "sr": 0.6,
+          "ssr": 0.4
+        },
+        "top3_relevance": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "ZdqTePSV1K",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.7,
+          "max_score": 1.9286,
+          "ns": 0.925,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.7045,
+          "max_score": 1.9512,
+          "ns": 0.9261,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.4667,
+          "max_score": 2.0,
+          "ns": 0.8667,
+          "sr": 0.6,
+          "ssr": 0.6
+        }
+      }
+    },
+    {
+      "paper_id": "Zis7Mgk2Sf",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.8,
+          "max_score": 2.0,
+          "ns": 0.95,
+          "sr": 1.0,
+          "ssr": 0.8
+        },
+        "weighted": {
+          "mean_score": 1.8,
+          "max_score": 2.0,
+          "ns": 0.95,
+          "sr": 1.0,
+          "ssr": 0.8
+        },
+        "top3_relevance": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "ZjrId3p45T",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.7407,
+          "max_score": 0.8889,
+          "ns": 0.6852,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.7407,
+          "max_score": 0.8889,
+          "ns": 0.6852,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "a9VfggyjQa",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.2105,
+          "max_score": -0.1053,
+          "ns": 0.4474,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.2105,
+          "max_score": -0.1053,
+          "ns": 0.4474,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "aJeLhLcsh0",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.2857,
+          "max_score": 0.2857,
+          "ns": 0.5714,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.2857,
+          "max_score": 0.2857,
+          "ns": 0.5714,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "afpc1MFMYU",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.0417,
+          "max_score": 1.0,
+          "ns": 0.4896,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.0446,
+          "max_score": 1.0,
+          "ns": 0.4888,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.4,
+          "ssr": 0.4
+        }
+      }
+    },
+    {
+      "paper_id": "b74kufhhsk",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.5556,
+          "max_score": 1.5556,
+          "ns": 0.8889,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.5556,
+          "max_score": 1.5556,
+          "ns": 0.8889,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "c0dhw1du33",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.2
+        },
+        "weighted": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.2
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "cCIQSqhuo2",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0769,
+          "max_score": 1.0769,
+          "ns": 0.7692,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.0769,
+          "max_score": 1.0769,
+          "ns": 0.7692,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "cTsYaXSm9O",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "cz4EevJGHf",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.6,
+          "max_score": -0.3333,
+          "ns": 0.35,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.6,
+          "max_score": -0.3333,
+          "ns": 0.35,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.9333,
+          "max_score": 2.0,
+          "ns": 0.7333,
+          "sr": 0.2,
+          "ssr": 0.2
+        }
+      }
+    },
+    {
+      "paper_id": "d1uyU3JrpO",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.3818,
+          "max_score": 1.6364,
+          "ns": 0.4045,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.3818,
+          "max_score": 1.6364,
+          "ns": 0.4045,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 2.0,
+          "ns": 0.5,
+          "sr": 0.2,
+          "ssr": 0.2
+        }
+      }
+    },
+    {
+      "paper_id": "d2aGLPSpFz",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.0816,
+          "max_score": 0.8571,
+          "ns": 0.5204,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0816,
+          "max_score": 0.8571,
+          "ns": 0.5204,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.8095,
+          "max_score": 2.0,
+          "ns": 0.9524,
+          "sr": 0.8571,
+          "ssr": 0.8571
+        }
+      }
+    },
+    {
+      "paper_id": "dY44CURN4v",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "dfOqiHuklY",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "dhRXGWJ027",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        },
+        "weighted": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "dlIoumNiXt",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.2407,
+          "max_score": 0.5185,
+          "ns": 0.4398,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.2426,
+          "max_score": 0.5185,
+          "ns": 0.4393,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.3333,
+          "max_score": 2.0,
+          "ns": 0.5833,
+          "sr": 0.25,
+          "ssr": 0.25
+        }
+      }
+    },
+    {
+      "paper_id": "dtmTQawQN2",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "eFjv7NPOn1",
+      "policies": {
+        "max": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "esBoQFmD7v",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "etxseIT47b",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        },
+        "weighted": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        }
+      }
+    },
+    {
+      "paper_id": "f6ibJCQfH4",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.9474,
+          "max_score": 0.9474,
+          "ns": 0.7368,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.9474,
+          "max_score": 0.9474,
+          "ns": 0.7368,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "fGflKXfEP1",
+      "policies": {
+        "max": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.8
+        },
+        "mean": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.8,
+          "ssr": 0.6
+        },
+        "weighted": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.8,
+          "ssr": 0.6
+        },
+        "top3_relevance": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "fNyfV5otuV",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.2,
+          "max_score": 0.4,
+          "ns": 0.55,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.2,
+          "max_score": 0.4,
+          "ns": 0.55,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.6667,
+          "ns": 0.5,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "g9XyES5Vna",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.25,
+          "max_score": 1.75,
+          "ns": 0.8125,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.25,
+          "max_score": 1.75,
+          "ns": 0.8125,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "gHGrzxFujU",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.0938,
+          "max_score": 0.75,
+          "ns": 0.4766,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.1005,
+          "max_score": 0.75,
+          "ns": 0.4749,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.3333,
+          "max_score": 0.6667,
+          "ns": 0.5833,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "gTYzm0Qchr",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.6
+        },
+        "weighted": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.6
+        },
+        "top3_relevance": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.6,
+          "ssr": 0.6
+        }
+      }
+    },
+    {
+      "paper_id": "gqqKARGb8s",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2471,
+          "max_score": 1.2941,
+          "ns": 0.8118,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2471,
+          "max_score": 1.2941,
+          "ns": 0.8118,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "grlezgVg4s",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0,
+          "max_score": 1.6,
+          "ns": 0.75,
+          "sr": 0.25,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.0,
+          "max_score": 1.6,
+          "ns": 0.75,
+          "sr": 0.25,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "h3KHwZCnxH",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.32,
+          "max_score": 1.2,
+          "ns": 0.58,
+          "sr": 0.4,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.32,
+          "max_score": 1.2,
+          "ns": 0.58,
+          "sr": 0.4,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.9333,
+          "max_score": 2.0,
+          "ns": 0.7333,
+          "sr": 0.4,
+          "ssr": 0.4
+        }
+      }
+    },
+    {
+      "paper_id": "hRMAo5N66M",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "hYxZJycvrz",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.6364,
+          "max_score": 2.0,
+          "ns": 0.9091,
+          "sr": 1.0,
+          "ssr": 0.25
+        },
+        "weighted": {
+          "mean_score": 1.6364,
+          "max_score": 2.0,
+          "ns": 0.9091,
+          "sr": 1.0,
+          "ssr": 0.25
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "hcLeFe7idT",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.1818,
+          "max_score": 1.6364,
+          "ns": 0.7955,
+          "sr": 0.75,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.1818,
+          "max_score": 1.6364,
+          "ns": 0.7955,
+          "sr": 0.75,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.6667,
+          "max_score": 2.0,
+          "ns": 0.9167,
+          "sr": 0.75,
+          "ssr": 0.75
+        }
+      }
+    },
+    {
+      "paper_id": "iA8lD3oG5G",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.5263,
+          "max_score": 0.9474,
+          "ns": 0.6316,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.5263,
+          "max_score": 0.9474,
+          "ns": 0.6316,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -1.3333,
+          "max_score": -0.6667,
+          "ns": 0.1667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "iFOXz5H2gB",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0513,
+          "max_score": 1.6923,
+          "ns": 0.7628,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.0405,
+          "max_score": 1.6923,
+          "ns": 0.7601,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "ifnxXCCEiM",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.9206,
+          "max_score": 2.0,
+          "ns": 0.7302,
+          "sr": 0.5,
+          "ssr": 0.1667
+        },
+        "weighted": {
+          "mean_score": 0.9206,
+          "max_score": 2.0,
+          "ns": 0.7302,
+          "sr": 0.5,
+          "ssr": 0.1667
+        },
+        "top3_relevance": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "ilpL2qACla",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.9474,
+          "max_score": 0.9474,
+          "ns": 0.7368,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.9474,
+          "max_score": 0.9474,
+          "ns": 0.7368,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "j6H7c3aQyb",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "jP59rz1bZk",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.9091,
+          "max_score": 0.9091,
+          "ns": 0.7273,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.9091,
+          "max_score": 0.9091,
+          "ns": 0.7273,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "jssraGlHtK",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.5,
+          "max_score": 2.0,
+          "ns": 0.875,
+          "sr": 1.0,
+          "ssr": 0.5
+        },
+        "weighted": {
+          "mean_score": 1.5,
+          "max_score": 2.0,
+          "ns": 0.875,
+          "sr": 1.0,
+          "ssr": 0.5
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "kJQgMGLrow",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0,
+          "max_score": 1.8333,
+          "ns": 0.75,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.0,
+          "max_score": 1.8333,
+          "ns": 0.75,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 2.0,
+          "ns": 0.6667,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        }
+      }
+    },
+    {
+      "paper_id": "kNpK6aeccu",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2353,
+          "max_score": 1.9412,
+          "ns": 0.8088,
+          "sr": 0.8,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2391,
+          "max_score": 1.96,
+          "ns": 0.8098,
+          "sr": 0.8,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "l19DmXbwPK",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.7917,
+          "max_score": 1.5,
+          "ns": 0.6979,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.7929,
+          "max_score": 1.5,
+          "ns": 0.6982,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.0,
+          "max_score": 2.0,
+          "ns": 0.75,
+          "sr": 0.25,
+          "ssr": 0.25
+        }
+      }
+    },
+    {
+      "paper_id": "lSTJ628SXl",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.619,
+          "max_score": 2.0,
+          "ns": 0.9048,
+          "sr": 1.0,
+          "ssr": 0.3333
+        },
+        "weighted": {
+          "mean_score": 1.619,
+          "max_score": 2.0,
+          "ns": 0.9048,
+          "sr": 1.0,
+          "ssr": 0.3333
+        },
+        "top3_relevance": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "li59703WbA",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.3846,
+          "max_score": 2.0,
+          "ns": 0.8462,
+          "sr": 1.0,
+          "ssr": 0.3333
+        },
+        "weighted": {
+          "mean_score": 1.3846,
+          "max_score": 2.0,
+          "ns": 0.8462,
+          "sr": 1.0,
+          "ssr": 0.3333
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "mBstuGUaXo",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.4,
+          "max_score": 0.3158,
+          "ns": 0.4,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.4,
+          "max_score": 0.3158,
+          "ns": 0.4,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.4,
+          "max_score": 2.0,
+          "ns": 0.6,
+          "sr": 0.2,
+          "ssr": 0.2
+        }
+      }
+    },
+    {
+      "paper_id": "mEV0nvHcK3",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.2667,
+          "max_score": 0.8,
+          "ns": 0.5667,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.2667,
+          "max_score": 0.8,
+          "ns": 0.5667,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "mNYsX2kcsl",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.5,
+          "max_score": 0.5,
+          "ns": 0.625,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.5,
+          "max_score": 0.5,
+          "ns": 0.625,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "mg4ANJcd0d",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.4,
+          "max_score": 0.4,
+          "ns": 0.4,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.4,
+          "max_score": 0.4,
+          "ns": 0.4,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.6667,
+          "ns": 0.5,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "nHaaNf5cOM",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "nq5bt0mRTC",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.1385,
+          "max_score": 1.6923,
+          "ns": 0.7846,
+          "sr": 0.8,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.1385,
+          "max_score": 1.6923,
+          "ns": 0.7846,
+          "sr": 0.8,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.4667,
+          "max_score": 2.0,
+          "ns": 0.8667,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "oOaoNaoCJw",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.1059,
+          "max_score": 1.5294,
+          "ns": 0.7765,
+          "sr": 0.6,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.1059,
+          "max_score": 1.5294,
+          "ns": 0.7765,
+          "sr": 0.6,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "oYzDcCZdR9",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.8182,
+          "max_score": 2.0,
+          "ns": 0.9545,
+          "sr": 1.0,
+          "ssr": 0.5
+        },
+        "weighted": {
+          "mean_score": 1.8182,
+          "max_score": 2.0,
+          "ns": 0.9545,
+          "sr": 1.0,
+          "ssr": 0.5
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "p6nhzZ9ilZ",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.4667,
+          "max_score": 2.0,
+          "ns": 0.8667,
+          "sr": 0.8,
+          "ssr": 0.4
+        },
+        "weighted": {
+          "mean_score": 1.4667,
+          "max_score": 2.0,
+          "ns": 0.8667,
+          "sr": 0.8,
+          "ssr": 0.4
+        },
+        "top3_relevance": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "pMfpm26D73",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.92,
+          "max_score": 2.0,
+          "ns": 0.98,
+          "sr": 1.0,
+          "ssr": 0.8
+        },
+        "weighted": {
+          "mean_score": 1.92,
+          "max_score": 2.0,
+          "ns": 0.98,
+          "sr": 1.0,
+          "ssr": 0.8
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "q0JaH6Ukqb",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.04,
+          "max_score": 2.0,
+          "ns": 0.76,
+          "sr": 0.8,
+          "ssr": 0.2
+        },
+        "weighted": {
+          "mean_score": 1.04,
+          "max_score": 2.0,
+          "ns": 0.76,
+          "sr": 0.8,
+          "ssr": 0.2
+        },
+        "top3_relevance": {
+          "mean_score": 1.4667,
+          "max_score": 2.0,
+          "ns": 0.8667,
+          "sr": 0.6,
+          "ssr": 0.6
+        }
+      }
+    },
+    {
+      "paper_id": "qLfo1sef50",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.3913,
+          "max_score": 1.4783,
+          "ns": 0.8478,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.3913,
+          "max_score": 1.4783,
+          "ns": 0.8478,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "qOgKMqv9T7",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.3704,
+          "max_score": -0.3704,
+          "ns": 0.4074,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.3704,
+          "max_score": -0.3704,
+          "ns": 0.4074,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -0.6667,
+          "max_score": -0.6667,
+          "ns": 0.3333,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "qUtxbtsfwp",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.4,
+          "max_score": 1.1429,
+          "ns": 0.6,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.4,
+          "max_score": 1.1429,
+          "ns": 0.6,
+          "sr": 0.2,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 2.0,
+          "ns": 0.6667,
+          "sr": 0.2,
+          "ssr": 0.2
+        }
+      }
+    },
+    {
+      "paper_id": "qaJuLzY6iL",
+      "policies": {
+        "max": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "r3ZLefVUMO",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.4,
+          "max_score": 0.4,
+          "ns": 0.4,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.4,
+          "max_score": 0.4,
+          "ns": 0.4,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -1.0,
+          "max_score": -0.6667,
+          "ns": 0.25,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "rc65N9xIrY",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.431,
+          "max_score": 2.0,
+          "ns": 0.6078,
+          "sr": 0.25,
+          "ssr": 0.25
+        },
+        "weighted": {
+          "mean_score": 0.4286,
+          "max_score": 2.0,
+          "ns": 0.6071,
+          "sr": 0.25,
+          "ssr": 0.25
+        },
+        "top3_relevance": {
+          "mean_score": -0.3333,
+          "max_score": 2.0,
+          "ns": 0.4167,
+          "sr": 0.25,
+          "ssr": 0.25
+        }
+      }
+    },
+    {
+      "paper_id": "reuShgiHdg",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.3158,
+          "max_score": 0.3158,
+          "ns": 0.5789,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.3158,
+          "max_score": 0.3158,
+          "ns": 0.5789,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "sgHza4bz3n",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.5641,
+          "max_score": 1.0769,
+          "ns": 0.641,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.5641,
+          "max_score": 1.0769,
+          "ns": 0.641,
+          "sr": 0.6667,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        }
+      }
+    },
+    {
+      "paper_id": "tNGdLEL4R0",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.0741,
+          "max_score": -0.0741,
+          "ns": 0.4815,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.0741,
+          "max_score": -0.0741,
+          "ns": 0.4815,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": -0.6667,
+          "max_score": -0.6667,
+          "ns": 0.3333,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "tO7OVZkCo1",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.7302,
+          "max_score": 1.0476,
+          "ns": 0.6825,
+          "sr": 0.3333,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.7302,
+          "max_score": 1.0476,
+          "ns": 0.6825,
+          "sr": 0.3333,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.5556,
+          "max_score": 2.0,
+          "ns": 0.8889,
+          "sr": 0.6667,
+          "ssr": 0.6667
+        }
+      }
+    },
+    {
+      "paper_id": "teUg2pMrF0",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.9385,
+          "max_score": 2.0,
+          "ns": 0.9846,
+          "sr": 1.0,
+          "ssr": 0.8
+        },
+        "weighted": {
+          "mean_score": 1.9385,
+          "max_score": 2.0,
+          "ns": 0.9846,
+          "sr": 1.0,
+          "ssr": 0.8
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "tnyxtaSve5",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "u4mobiHTJl",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.3913,
+          "max_score": 1.6522,
+          "ns": 0.8478,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.3913,
+          "max_score": 1.6522,
+          "ns": 0.8478,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "uXYZZv6fiE",
+      "policies": {
+        "max": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "ub44gZJNhk",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "uiuwlZ3cPe",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.0238,
+          "max_score": 1.6667,
+          "ns": 0.756,
+          "sr": 0.4286,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.0238,
+          "max_score": 1.6667,
+          "ns": 0.756,
+          "sr": 0.4286,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.4286,
+          "max_score": 2.0,
+          "ns": 0.8571,
+          "sr": 0.5714,
+          "ssr": 0.5714
+        }
+      }
+    },
+    {
+      "paper_id": "up21Rwj5Fo",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.6429,
+          "max_score": 2.0,
+          "ns": 0.6607,
+          "sr": 0.25,
+          "ssr": 0.25
+        },
+        "weighted": {
+          "mean_score": 0.6429,
+          "max_score": 2.0,
+          "ns": 0.6607,
+          "sr": 0.25,
+          "ssr": 0.25
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 2.0,
+          "ns": 0.6667,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "vMtmlTCYqn",
+      "policies": {
+        "max": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "mean": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "ns": 0.0,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "vhACnRfuYh",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.3263,
+          "max_score": 2.0,
+          "ns": 0.8316,
+          "sr": 0.8,
+          "ssr": 0.2
+        },
+        "weighted": {
+          "mean_score": 1.3263,
+          "max_score": 2.0,
+          "ns": 0.8316,
+          "sr": 0.8,
+          "ssr": 0.2
+        },
+        "top3_relevance": {
+          "mean_score": 1.7333,
+          "max_score": 2.0,
+          "ns": 0.9333,
+          "sr": 0.8,
+          "ssr": 0.8
+        }
+      }
+    },
+    {
+      "paper_id": "vmfRdANa6a",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.9,
+          "max_score": 2.0,
+          "ns": 0.975,
+          "sr": 1.0,
+          "ssr": 0.75
+        },
+        "weighted": {
+          "mean_score": 1.9,
+          "max_score": 2.0,
+          "ns": 0.975,
+          "sr": 1.0,
+          "ssr": 0.75
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "vt65VjJakt",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "wBJIO15pBV",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.9333,
+          "max_score": 1.6667,
+          "ns": 0.7333,
+          "sr": 0.8,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.9333,
+          "max_score": 1.6667,
+          "ns": 0.7333,
+          "sr": 0.8,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.9333,
+          "max_score": 2.0,
+          "ns": 0.7333,
+          "sr": 0.2,
+          "ssr": 0.2
+        }
+      }
+    },
+    {
+      "paper_id": "wUEp13rqXP",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "wiQe95BPaB",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "wtcRXLaFrJ",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.5556,
+          "max_score": 1.1111,
+          "ns": 0.6389,
+          "sr": 0.25,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.5556,
+          "max_score": 1.1111,
+          "ns": 0.6389,
+          "sr": 0.25,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "xmbdACI0xu",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.6667,
+          "max_score": 1.3333,
+          "ns": 0.6667,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.6667,
+          "max_score": 1.3333,
+          "ns": 0.6667,
+          "sr": 0.5,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "xtlixzbcfV",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "weighted": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "ybno0ZP44z",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.8571,
+          "max_score": 2.0,
+          "ns": 0.7143,
+          "sr": 0.2,
+          "ssr": 0.2
+        },
+        "weighted": {
+          "mean_score": 0.8571,
+          "max_score": 2.0,
+          "ns": 0.7143,
+          "sr": 0.2,
+          "ssr": 0.2
+        },
+        "top3_relevance": {
+          "mean_score": 0.4,
+          "max_score": 2.0,
+          "ns": 0.6,
+          "sr": 0.2,
+          "ssr": 0.2
+        }
+      }
+    },
+    {
+      "paper_id": "z2rrB4S3hg",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": -0.2667,
+          "max_score": 0.0,
+          "ns": 0.4333,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": -0.2667,
+          "max_score": 0.0,
+          "ns": 0.4333,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.2222,
+          "max_score": 2.0,
+          "ns": 0.5556,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        }
+      }
+    },
+    {
+      "paper_id": "zC0ZxjXixH",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.4872,
+          "max_score": 1.6923,
+          "ns": 0.8718,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.4872,
+          "max_score": 1.6923,
+          "ns": 0.8718,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        }
+      }
+    },
+    {
+      "paper_id": "zKbQUkh6qe",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.25,
+          "max_score": 1.3333,
+          "ns": 0.8125,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2549,
+          "max_score": 1.3333,
+          "ns": 0.8137,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.3333,
+          "max_score": 2.0,
+          "ns": 0.8333,
+          "sr": 0.5,
+          "ssr": 0.5
+        }
+      }
+    },
+    {
+      "paper_id": "zL6ljQvPzZ",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 1.2,
+          "max_score": 1.5,
+          "ns": 0.8,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 1.2,
+          "max_score": 1.5,
+          "ns": 0.8,
+          "sr": 1.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.4667,
+          "max_score": 2.0,
+          "ns": 0.8667,
+          "sr": 0.6,
+          "ssr": 0.6
+        }
+      }
+    },
+    {
+      "paper_id": "zLMOug6hHj",
+      "policies": {
+        "max": {
+          "mean_score": 1.2,
+          "max_score": 2.0,
+          "ns": 0.8,
+          "sr": 0.8,
+          "ssr": 0.8
+        },
+        "mean": {
+          "mean_score": 0.88,
+          "max_score": 2.0,
+          "ns": 0.72,
+          "sr": 0.6,
+          "ssr": 0.6
+        },
+        "weighted": {
+          "mean_score": 0.88,
+          "max_score": 2.0,
+          "ns": 0.72,
+          "sr": 0.6,
+          "ssr": 0.6
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 2.0,
+          "ns": 0.6667,
+          "sr": 0.6,
+          "ssr": 0.6
+        }
+      }
+    },
+    {
+      "paper_id": "zV5pkTMHPP",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.5,
+          "max_score": 0.8571,
+          "ns": 0.625,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.4786,
+          "max_score": 0.8571,
+          "ns": 0.6196,
+          "sr": 0.0,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 0.6667,
+          "max_score": 0.6667,
+          "ns": 0.6667,
+          "sr": 0.0,
+          "ssr": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": "zf9zwCRKyP",
+      "policies": {
+        "max": {
+          "mean_score": 2.0,
+          "max_score": 2.0,
+          "ns": 1.0,
+          "sr": 1.0,
+          "ssr": 1.0
+        },
+        "mean": {
+          "mean_score": 0.8148,
+          "max_score": 1.1111,
+          "ns": 0.7037,
+          "sr": 0.3333,
+          "ssr": 0.0
+        },
+        "weighted": {
+          "mean_score": 0.8148,
+          "max_score": 1.1111,
+          "ns": 0.7037,
+          "sr": 0.3333,
+          "ssr": 0.0
+        },
+        "top3_relevance": {
+          "mean_score": 1.1111,
+          "max_score": 2.0,
+          "ns": 0.7778,
+          "sr": 0.3333,
+          "ssr": 0.3333
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "setting": {
+    "conferences": [
+      "ICLR2024",
+      "ICLR2025",
+      "ICLR2026",
+      "ICML2025",
+      "Neurlps2025"
+    ],
+    "models": [
+      "human",
+      "sea",
+      "deepreview",
+      "reviewer2",
+      "cyclereview",
+      "tree"
+    ],
+    "max_papers_per_conference": 199,
+    "task2_shared_across_models": true
+  },
+  "n_papers_per_conference": {
+    "ICLR2024": 199,
+    "ICLR2025": 199,
+    "ICLR2026": 199,
+    "ICML2025": 199,
+    "Neurlps2025": 199
+  },
+  "human_vs_model": {
+    "sea": {
+      "claim_weighted_kappa_mean_over_conferences": 0.2217,
+      "claim_macro_f1_mean_over_conferences": 0.3192,
+      "best_evidence_jaccard_mean_over_conferences": 0.3827,
+      "n_aligned_claims_total": 2461
+    },
+    "deepreview": {
+      "claim_weighted_kappa_mean_over_conferences": 0.2102,
+      "claim_macro_f1_mean_over_conferences": 0.3323,
+      "best_evidence_jaccard_mean_over_conferences": 0.414,
+      "n_aligned_claims_total": 3952
+    },
+    "reviewer2": {
+      "claim_weighted_kappa_mean_over_conferences": 0.1166,
+      "claim_macro_f1_mean_over_conferences": 0.2932,
+      "best_evidence_jaccard_mean_over_conferences": 0.3771,
+      "n_aligned_claims_total": 2833
+    },
+    "cyclereview": {
+      "claim_weighted_kappa_mean_over_conferences": 0.1521,
+      "claim_macro_f1_mean_over_conferences": 0.3308,
+      "best_evidence_jaccard_mean_over_conferences": 0.3704,
+      "n_aligned_claims_total": 3453
+    },
+    "tree": {
+      "claim_weighted_kappa_mean_over_conferences": 0.1585,
+      "claim_macro_f1_mean_over_conferences": 0.3283,
+      "best_evidence_jaccard_mean_over_conferences": 0.3673,
+      "n_aligned_claims_total": 3235
+    }
+  },
+  "coverage_avg_over_conferences": {
+    "human": {
+      "claim_attempt_coverage_rate": 0.9741,
+      "claim_success_coverage_rate": 0.9741,
+      "evidence_coverage_rate": 0.9741,
+      "decisive_coverage_rate": 0.6123,
+      "pair_failure_rate": 0.0
+    },
+    "sea": {
+      "claim_attempt_coverage_rate": 0.9685,
+      "claim_success_coverage_rate": 0.9685,
+      "evidence_coverage_rate": 0.9685,
+      "decisive_coverage_rate": 0.6615,
+      "pair_failure_rate": 0.0
+    },
+    "deepreview": {
+      "claim_attempt_coverage_rate": 0.9662,
+      "claim_success_coverage_rate": 0.9662,
+      "evidence_coverage_rate": 0.9662,
+      "decisive_coverage_rate": 0.5939,
+      "pair_failure_rate": 0.0
+    },
+    "reviewer2": {
+      "claim_attempt_coverage_rate": 0.9588,
+      "claim_success_coverage_rate": 0.9588,
+      "evidence_coverage_rate": 0.9588,
+      "decisive_coverage_rate": 0.5952,
+      "pair_failure_rate": 0.0
+    },
+    "cyclereview": {
+      "claim_attempt_coverage_rate": 0.9692,
+      "claim_success_coverage_rate": 0.9692,
+      "evidence_coverage_rate": 0.9692,
+      "decisive_coverage_rate": 0.6062,
+      "pair_failure_rate": 0.0
+    },
+    "tree": {
+      "claim_attempt_coverage_rate": 0.9677,
+      "claim_success_coverage_rate": 0.9677,
+      "evidence_coverage_rate": 0.9677,
+      "decisive_coverage_rate": 0.6377,
+      "pair_failure_rate": 0.0
+    }
+  },
+  "multi_rater_paper_level_mean": {
+    "fleiss_kappa": 0.1578,
+    "krippendorff_alpha_ordinal": 0.3398
+  }
+}

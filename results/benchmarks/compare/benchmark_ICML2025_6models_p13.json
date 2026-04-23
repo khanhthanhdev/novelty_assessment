@@ -1,0 +1,1878 @@
+{
+  "models": [
+    "cyclereview",
+    "deepreview",
+    "human",
+    "reviewer2",
+    "sea",
+    "tree"
+  ],
+  "n_papers_common": 199,
+  "phases_evaluated": [
+    1,
+    3
+  ],
+  "phase1_extraction": {
+    "n_papers": 199,
+    "claim_count_stats": {
+      "cyclereview": {
+        "mean": 6.7889,
+        "median": 5.0,
+        "std": 6.8307,
+        "min": 0.0,
+        "max": 38.0,
+        "n_papers": 199
+      },
+      "deepreview": {
+        "mean": 8.5678,
+        "median": 7.0,
+        "std": 6.0744,
+        "min": 1.0,
+        "max": 36.0,
+        "n_papers": 199
+      },
+      "human": {
+        "mean": 5.1558,
+        "median": 5.0,
+        "std": 3.8932,
+        "min": 0.0,
+        "max": 17.0,
+        "n_papers": 199
+      },
+      "reviewer2": {
+        "mean": 3.4925,
+        "median": 3.0,
+        "std": 1.7676,
+        "min": 1.0,
+        "max": 12.0,
+        "n_papers": 199
+      },
+      "sea": {
+        "mean": 3.1307,
+        "median": 3.0,
+        "std": 1.9678,
+        "min": 1.0,
+        "max": 14.0,
+        "n_papers": 199
+      },
+      "tree": {
+        "mean": 4.1055,
+        "median": 4.0,
+        "std": 1.8792,
+        "min": 1.0,
+        "max": 19.0,
+        "n_papers": 199
+      }
+    },
+    "pairwise_claim_overlap": {
+      "cyclereview_vs_deepreview": {
+        "mean": 0.2692,
+        "n_papers": 199
+      },
+      "cyclereview_vs_human": {
+        "mean": 0.2031,
+        "n_papers": 199
+      },
+      "cyclereview_vs_reviewer2": {
+        "mean": 0.214,
+        "n_papers": 199
+      },
+      "cyclereview_vs_sea": {
+        "mean": 0.24,
+        "n_papers": 199
+      },
+      "cyclereview_vs_tree": {
+        "mean": 0.2454,
+        "n_papers": 199
+      },
+      "deepreview_vs_human": {
+        "mean": 0.2005,
+        "n_papers": 199
+      },
+      "deepreview_vs_reviewer2": {
+        "mean": 0.2309,
+        "n_papers": 199
+      },
+      "deepreview_vs_sea": {
+        "mean": 0.2619,
+        "n_papers": 199
+      },
+      "deepreview_vs_tree": {
+        "mean": 0.2559,
+        "n_papers": 199
+      },
+      "human_vs_reviewer2": {
+        "mean": 0.1793,
+        "n_papers": 199
+      },
+      "human_vs_sea": {
+        "mean": 0.2003,
+        "n_papers": 199
+      },
+      "human_vs_tree": {
+        "mean": 0.1953,
+        "n_papers": 199
+      },
+      "reviewer2_vs_sea": {
+        "mean": 0.2413,
+        "n_papers": 199
+      },
+      "reviewer2_vs_tree": {
+        "mean": 0.2492,
+        "n_papers": 199
+      },
+      "sea_vs_tree": {
+        "mean": 0.2853,
+        "n_papers": 199
+      }
+    },
+    "pairwise_core_task_similarity": {
+      "cyclereview_vs_deepreview": {
+        "mean": 0.7509,
+        "n_papers": 199
+      },
+      "cyclereview_vs_human": {
+        "mean": 0.727,
+        "n_papers": 199
+      },
+      "cyclereview_vs_reviewer2": {
+        "mean": 0.6999,
+        "n_papers": 199
+      },
+      "cyclereview_vs_sea": {
+        "mean": 0.7068,
+        "n_papers": 199
+      },
+      "cyclereview_vs_tree": {
+        "mean": 0.7071,
+        "n_papers": 199
+      },
+      "deepreview_vs_human": {
+        "mean": 0.7368,
+        "n_papers": 199
+      },
+      "deepreview_vs_reviewer2": {
+        "mean": 0.7307,
+        "n_papers": 199
+      },
+      "deepreview_vs_sea": {
+        "mean": 0.7188,
+        "n_papers": 199
+      },
+      "deepreview_vs_tree": {
+        "mean": 0.7186,
+        "n_papers": 199
+      },
+      "human_vs_reviewer2": {
+        "mean": 0.7217,
+        "n_papers": 199
+      },
+      "human_vs_sea": {
+        "mean": 0.7093,
+        "n_papers": 199
+      },
+      "human_vs_tree": {
+        "mean": 0.7149,
+        "n_papers": 199
+      },
+      "reviewer2_vs_sea": {
+        "mean": 0.7579,
+        "n_papers": 199
+      },
+      "reviewer2_vs_tree": {
+        "mean": 0.7688,
+        "n_papers": 199
+      },
+      "sea_vs_tree": {
+        "mean": 0.738,
+        "n_papers": 199
+      }
+    },
+    "stance_distributions": {
+      "per_model": {
+        "cyclereview": {
+          "not_novel": 0.2443,
+          "somewhat_novel": 0.02,
+          "novel": 0.493,
+          "unclear": 0.2428
+        },
+        "deepreview": {
+          "not_novel": 0.2217,
+          "somewhat_novel": 0.0305,
+          "novel": 0.3994,
+          "unclear": 0.3484
+        },
+        "human": {
+          "not_novel": 0.0429,
+          "somewhat_novel": 0.1072,
+          "novel": 0.7641,
+          "unclear": 0.0858
+        },
+        "reviewer2": {
+          "not_novel": 0.1856,
+          "somewhat_novel": 0.1108,
+          "novel": 0.646,
+          "unclear": 0.0576
+        },
+        "sea": {
+          "not_novel": 0.053,
+          "somewhat_novel": 0.0433,
+          "novel": 0.8026,
+          "unclear": 0.1011
+        },
+        "tree": {
+          "not_novel": 0.0967,
+          "somewhat_novel": 0.0612,
+          "novel": 0.705,
+          "unclear": 0.1371
+        }
+      },
+      "total_claims_per_model": {
+        "cyclereview": 1351,
+        "deepreview": 1705,
+        "human": 1026,
+        "reviewer2": 695,
+        "sea": 623,
+        "tree": 817
+      },
+      "pairwise_jsd": {
+        "cyclereview_vs_deepreview": 0.0116,
+        "cyclereview_vs_human": 0.1294,
+        "cyclereview_vs_reviewer2": 0.0797,
+        "cyclereview_vs_sea": 0.0999,
+        "cyclereview_vs_tree": 0.0561,
+        "deepreview_vs_human": 0.1674,
+        "deepreview_vs_reviewer2": 0.1232,
+        "deepreview_vs_sea": 0.1426,
+        "deepreview_vs_tree": 0.0872,
+        "human_vs_reviewer2": 0.0403,
+        "human_vs_sea": 0.0113,
+        "human_vs_tree": 0.0174,
+        "reviewer2_vs_sea": 0.0497,
+        "reviewer2_vs_tree": 0.0285,
+        "sea_vs_tree": 0.01
+      }
+    }
+  },
+  "phase3_verification": {
+    "n_papers": 199,
+    "paper_score_stats": {
+      "cyclereview": {
+        "mean": 1.1052,
+        "std": 0.8615,
+        "n_papers": 189
+      },
+      "deepreview": {
+        "mean": 1.1388,
+        "std": 0.7571,
+        "n_papers": 199
+      },
+      "human": {
+        "mean": 1.3279,
+        "std": 0.7532,
+        "n_papers": 178
+      },
+      "reviewer2": {
+        "mean": 1.1722,
+        "std": 0.8532,
+        "n_papers": 199
+      },
+      "sea": {
+        "mean": 1.4507,
+        "std": 0.7635,
+        "n_papers": 199
+      },
+      "tree": {
+        "mean": 1.2144,
+        "std": 0.8675,
+        "n_papers": 199
+      }
+    },
+    "label_distributions": {
+      "cyclereview": {
+        "OVERSTATED": 64,
+        "SUPPORTED": 80,
+        "AMBIGUOUS": 34,
+        "UNDERSTATED": 10,
+        "UNSUPPORTED": 1
+      },
+      "deepreview": {
+        "OVERSTATED": 85,
+        "AMBIGUOUS": 28,
+        "SUPPORTED": 78,
+        "UNDERSTATED": 8
+      },
+      "human": {
+        "SUPPORTED": 97,
+        "OVERSTATED": 57,
+        "AMBIGUOUS": 18,
+        "UNDERSTATED": 6
+      },
+      "reviewer2": {
+        "OVERSTATED": 71,
+        "SUPPORTED": 88,
+        "AMBIGUOUS": 31,
+        "UNSUPPORTED": 3,
+        "UNDERSTATED": 6
+      },
+      "sea": {
+        "SUPPORTED": 123,
+        "AMBIGUOUS": 16,
+        "OVERSTATED": 54,
+        "UNDERSTATED": 5,
+        "UNSUPPORTED": 1
+      },
+      "tree": {
+        "SUPPORTED": 103,
+        "OVERSTATED": 56,
+        "AMBIGUOUS": 29,
+        "UNDERSTATED": 10,
+        "UNSUPPORTED": 1
+      }
+    },
+    "pairwise_paper_level": {
+      "cyclereview_vs_deepreview": {
+        "n_papers": 189,
+        "mae": 0.6464,
+        "accuracy": 0.4233,
+        "cohen_kappa": 0.1267,
+        "pearson_r": 0.4694,
+        "spearman_rho": 0.3701,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 40,
+            "OVERSTATED": 38,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 27,
+            "OVERSTATED": 26,
+            "AMBIGUOUS": 10,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 6,
+            "OVERSTATED": 15,
+            "AMBIGUOUS": 11,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 4,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 0
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "cyclereview_vs_human": {
+        "n_papers": 169,
+        "mae": 0.745,
+        "accuracy": 0.426,
+        "cohen_kappa": 0.1031,
+        "pearson_r": 0.2699,
+        "spearman_rho": 0.167,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 44,
+            "OVERSTATED": 22,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 32,
+            "OVERSTATED": 21,
+            "AMBIGUOUS": 6,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 14,
+            "OVERSTATED": 10,
+            "AMBIGUOUS": 6,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 3,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "cyclereview_vs_reviewer2": {
+        "n_papers": 189,
+        "mae": 0.7444,
+        "accuracy": 0.4392,
+        "cohen_kappa": 0.1495,
+        "pearson_r": 0.3009,
+        "spearman_rho": 0.2688,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 48,
+            "OVERSTATED": 25,
+            "AMBIGUOUS": 7,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 22,
+            "OVERSTATED": 27,
+            "AMBIGUOUS": 11,
+            "UNDERSTATED": 4,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 11,
+            "OVERSTATED": 13,
+            "AMBIGUOUS": 8,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 2
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 2,
+            "OVERSTATED": 4,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 1
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 1,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "cyclereview_vs_sea": {
+        "n_papers": 189,
+        "mae": 0.7286,
+        "accuracy": 0.455,
+        "cohen_kappa": 0.1308,
+        "pearson_r": 0.3228,
+        "spearman_rho": 0.2223,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 59,
+            "OVERSTATED": 19,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 38,
+            "OVERSTATED": 20,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 18,
+            "OVERSTATED": 9,
+            "AMBIGUOUS": 6,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 4,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 1
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 1,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "cyclereview_vs_tree": {
+        "n_papers": 189,
+        "mae": 0.5279,
+        "accuracy": 0.4868,
+        "cohen_kappa": 0.2183,
+        "pearson_r": 0.6502,
+        "spearman_rho": 0.6097,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 58,
+            "OVERSTATED": 19,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 35,
+            "OVERSTATED": 19,
+            "AMBIGUOUS": 8,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 6,
+            "OVERSTATED": 13,
+            "AMBIGUOUS": 11,
+            "UNDERSTATED": 4,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 4,
+            "UNSUPPORTED": 1
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 1,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "deepreview_vs_human": {
+        "n_papers": 178,
+        "mae": 0.6258,
+        "accuracy": 0.4888,
+        "cohen_kappa": 0.1924,
+        "pearson_r": 0.3762,
+        "spearman_rho": 0.3174,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 51,
+            "OVERSTATED": 19,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 35,
+            "OVERSTATED": 27,
+            "AMBIGUOUS": 8,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 11,
+            "OVERSTATED": 8,
+            "AMBIGUOUS": 7,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 3,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 0
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "deepreview_vs_reviewer2": {
+        "n_papers": 199,
+        "mae": 0.7071,
+        "accuracy": 0.397,
+        "cohen_kappa": 0.0739,
+        "pearson_r": 0.3219,
+        "spearman_rho": 0.2728,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 41,
+            "OVERSTATED": 29,
+            "AMBIGUOUS": 7,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 36,
+            "OVERSTATED": 32,
+            "AMBIGUOUS": 14,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 1
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 11,
+            "OVERSTATED": 9,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 1
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 1,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 1
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "deepreview_vs_sea": {
+        "n_papers": 199,
+        "mae": 0.6566,
+        "accuracy": 0.4422,
+        "cohen_kappa": 0.1139,
+        "pearson_r": 0.4487,
+        "spearman_rho": 0.3419,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 59,
+            "OVERSTATED": 17,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 52,
+            "OVERSTATED": 24,
+            "AMBIGUOUS": 7,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 12,
+            "OVERSTATED": 10,
+            "AMBIGUOUS": 4,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 3,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 1
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "deepreview_vs_tree": {
+        "n_papers": 199,
+        "mae": 0.6271,
+        "accuracy": 0.4472,
+        "cohen_kappa": 0.1553,
+        "pearson_r": 0.4665,
+        "spearman_rho": 0.4218,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 53,
+            "OVERSTATED": 20,
+            "AMBIGUOUS": 4,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 44,
+            "OVERSTATED": 25,
+            "AMBIGUOUS": 11,
+            "UNDERSTATED": 5,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 6,
+            "OVERSTATED": 9,
+            "AMBIGUOUS": 10,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 4,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 1
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "human_vs_reviewer2": {
+        "n_papers": 178,
+        "mae": 0.6673,
+        "accuracy": 0.4551,
+        "cohen_kappa": 0.1344,
+        "pearson_r": 0.312,
+        "spearman_rho": 0.3705,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 55,
+            "OVERSTATED": 33,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 1
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 19,
+            "OVERSTATED": 21,
+            "AMBIGUOUS": 13,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 1
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 3,
+            "OVERSTATED": 9,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 1
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 1,
+            "OVERSTATED": 1,
+            "AMBIGUOUS": 4,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "human_vs_sea": {
+        "n_papers": 178,
+        "mae": 0.5588,
+        "accuracy": 0.5618,
+        "cohen_kappa": 0.2194,
+        "pearson_r": 0.406,
+        "spearman_rho": 0.3234,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 73,
+            "OVERSTATED": 22,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 29,
+            "OVERSTATED": 22,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 8,
+            "OVERSTATED": 3,
+            "AMBIGUOUS": 4,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 1
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 2,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "human_vs_tree": {
+        "n_papers": 178,
+        "mae": 0.6517,
+        "accuracy": 0.5281,
+        "cohen_kappa": 0.2256,
+        "pearson_r": 0.3516,
+        "spearman_rho": 0.313,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 66,
+            "OVERSTATED": 18,
+            "AMBIGUOUS": 10,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 24,
+            "OVERSTATED": 22,
+            "AMBIGUOUS": 9,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 3,
+            "OVERSTATED": 6,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 1
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 4,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "reviewer2_vs_sea": {
+        "n_papers": 199,
+        "mae": 0.7,
+        "accuracy": 0.4472,
+        "cohen_kappa": 0.1034,
+        "pearson_r": 0.2685,
+        "spearman_rho": 0.248,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 61,
+            "OVERSTATED": 23,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 45,
+            "OVERSTATED": 20,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 15,
+            "OVERSTATED": 6,
+            "AMBIGUOUS": 7,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 1
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 4,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 2,
+            "OVERSTATED": 1,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "reviewer2_vs_tree": {
+        "n_papers": 199,
+        "mae": 0.6522,
+        "accuracy": 0.4774,
+        "cohen_kappa": 0.1915,
+        "pearson_r": 0.4399,
+        "spearman_rho": 0.4125,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 60,
+            "OVERSTATED": 21,
+            "AMBIGUOUS": 4,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 36,
+            "OVERSTATED": 23,
+            "AMBIGUOUS": 9,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 5,
+            "OVERSTATED": 10,
+            "AMBIGUOUS": 12,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 1
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 2,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          }
+        }
+      },
+      "sea_vs_tree": {
+        "n_papers": 199,
+        "mae": 0.6455,
+        "accuracy": 0.5226,
+        "cohen_kappa": 0.1919,
+        "pearson_r": 0.3822,
+        "spearman_rho": 0.2882,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 75,
+            "OVERSTATED": 28,
+            "AMBIGUOUS": 14,
+            "UNDERSTATED": 6,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 26,
+            "OVERSTATED": 20,
+            "AMBIGUOUS": 7,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 2,
+            "OVERSTATED": 7,
+            "AMBIGUOUS": 6,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 1,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 0
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 0,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 1
+          }
+        }
+      }
+    },
+    "pairwise_claim_level": {
+      "cyclereview_vs_deepreview": {
+        "n_aligned_claims": 884,
+        "mae": 0.8956,
+        "accuracy": 0.483,
+        "cohen_kappa": 0.1156,
+        "weighted_kappa_quadratic": 0.2369,
+        "macro_f1": 0.3093,
+        "pearson_r": 0.2424,
+        "spearman_rho": 0.2265,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 342,
+            "OVERSTATED": 118,
+            "AMBIGUOUS": 6,
+            "UNDERSTATED": 36,
+            "UNSUPPORTED": 7
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 120,
+            "OVERSTATED": 59,
+            "AMBIGUOUS": 4,
+            "UNDERSTATED": 28,
+            "UNSUPPORTED": 9
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 14,
+            "OVERSTATED": 7,
+            "AMBIGUOUS": 11,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 36,
+            "OVERSTATED": 21,
+            "AMBIGUOUS": 4,
+            "UNDERSTATED": 11,
+            "UNSUPPORTED": 8
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 14,
+            "OVERSTATED": 13,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 9,
+            "UNSUPPORTED": 4
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.2354,
+          "ci_lower": 0.1644,
+          "ci_upper": 0.3046
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.3072,
+          "ci_lower": 0.264,
+          "ci_upper": 0.3491
+        }
+      },
+      "cyclereview_vs_human": {
+        "n_aligned_claims": 649,
+        "mae": 0.8505,
+        "accuracy": 0.5054,
+        "cohen_kappa": 0.1405,
+        "weighted_kappa_quadratic": 0.1567,
+        "macro_f1": 0.3421,
+        "pearson_r": 0.1748,
+        "spearman_rho": 0.1857,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 253,
+            "OVERSTATED": 70,
+            "AMBIGUOUS": 9,
+            "UNDERSTATED": 26,
+            "UNSUPPORTED": 2
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 107,
+            "OVERSTATED": 51,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 21,
+            "UNSUPPORTED": 1
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 11,
+            "OVERSTATED": 5,
+            "AMBIGUOUS": 15,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 30,
+            "OVERSTATED": 17,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 8,
+            "UNSUPPORTED": 1
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 8,
+            "OVERSTATED": 9,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 1
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.1557,
+          "ci_lower": 0.0686,
+          "ci_upper": 0.2405
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.3397,
+          "ci_lower": 0.2904,
+          "ci_upper": 0.3902
+        }
+      },
+      "cyclereview_vs_reviewer2": {
+        "n_aligned_claims": 550,
+        "mae": 0.8691,
+        "accuracy": 0.4836,
+        "cohen_kappa": 0.1348,
+        "weighted_kappa_quadratic": 0.2312,
+        "macro_f1": 0.3141,
+        "pearson_r": 0.2321,
+        "spearman_rho": 0.2301,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 203,
+            "OVERSTATED": 70,
+            "AMBIGUOUS": 7,
+            "UNDERSTATED": 25,
+            "UNSUPPORTED": 4
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 82,
+            "OVERSTATED": 42,
+            "AMBIGUOUS": 6,
+            "UNDERSTATED": 15,
+            "UNSUPPORTED": 5
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 8,
+            "OVERSTATED": 3,
+            "AMBIGUOUS": 13,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 19,
+            "OVERSTATED": 16,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 8,
+            "UNSUPPORTED": 4
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 5,
+            "OVERSTATED": 5,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 5,
+            "UNSUPPORTED": 0
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.2295,
+          "ci_lower": 0.1409,
+          "ci_upper": 0.3213
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.3123,
+          "ci_lower": 0.266,
+          "ci_upper": 0.3547
+        }
+      },
+      "cyclereview_vs_sea": {
+        "n_aligned_claims": 504,
+        "mae": 0.7427,
+        "accuracy": 0.5595,
+        "cohen_kappa": 0.1783,
+        "weighted_kappa_quadratic": 0.3274,
+        "macro_f1": 0.3538,
+        "pearson_r": 0.3542,
+        "spearman_rho": 0.2876,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 233,
+            "OVERSTATED": 49,
+            "AMBIGUOUS": 6,
+            "UNDERSTATED": 8,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 74,
+            "OVERSTATED": 35,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 13,
+            "UNSUPPORTED": 5
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 11,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 27,
+            "OVERSTATED": 11,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 5,
+            "UNSUPPORTED": 4
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 3,
+            "OVERSTATED": 6,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 6
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.3243,
+          "ci_lower": 0.211,
+          "ci_upper": 0.4221
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.3509,
+          "ci_lower": 0.2801,
+          "ci_upper": 0.4238
+        }
+      },
+      "cyclereview_vs_tree": {
+        "n_aligned_claims": 618,
+        "mae": 0.658,
+        "accuracy": 0.6197,
+        "cohen_kappa": 0.3289,
+        "weighted_kappa_quadratic": 0.4076,
+        "macro_f1": 0.4863,
+        "pearson_r": 0.4116,
+        "spearman_rho": 0.4224,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 285,
+            "OVERSTATED": 54,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 18,
+            "UNSUPPORTED": 7
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 73,
+            "OVERSTATED": 61,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 16,
+            "UNSUPPORTED": 4
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 7,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 21,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 17,
+            "OVERSTATED": 16,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 13,
+            "UNSUPPORTED": 8
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 5,
+            "OVERSTATED": 4,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 6,
+            "UNSUPPORTED": 3
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.4074,
+          "ci_lower": 0.3165,
+          "ci_upper": 0.4921
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.4854,
+          "ci_lower": 0.4362,
+          "ci_upper": 0.5355
+        }
+      },
+      "deepreview_vs_human": {
+        "n_aligned_claims": 808,
+        "mae": 0.8484,
+        "accuracy": 0.5062,
+        "cohen_kappa": 0.1108,
+        "weighted_kappa_quadratic": 0.1953,
+        "macro_f1": 0.3133,
+        "pearson_r": 0.1848,
+        "spearman_rho": 0.1668,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 331,
+            "OVERSTATED": 112,
+            "AMBIGUOUS": 15,
+            "UNDERSTATED": 28,
+            "UNSUPPORTED": 4
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 115,
+            "OVERSTATED": 49,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 19,
+            "UNSUPPORTED": 4
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 9,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 13,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 43,
+            "OVERSTATED": 14,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 16,
+            "UNSUPPORTED": 4
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 8,
+            "OVERSTATED": 9,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 4,
+            "UNSUPPORTED": 0
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.196,
+          "ci_lower": 0.1142,
+          "ci_upper": 0.2766
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.3123,
+          "ci_lower": 0.2713,
+          "ci_upper": 0.3539
+        }
+      },
+      "deepreview_vs_reviewer2": {
+        "n_aligned_claims": 638,
+        "mae": 0.8741,
+        "accuracy": 0.4953,
+        "cohen_kappa": 0.1362,
+        "weighted_kappa_quadratic": 0.1955,
+        "macro_f1": 0.3109,
+        "pearson_r": 0.208,
+        "spearman_rho": 0.2085,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 247,
+            "OVERSTATED": 80,
+            "AMBIGUOUS": 17,
+            "UNDERSTATED": 29,
+            "UNSUPPORTED": 9
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 82,
+            "OVERSTATED": 47,
+            "AMBIGUOUS": 7,
+            "UNDERSTATED": 21,
+            "UNSUPPORTED": 4
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 8,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 7,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 23,
+            "OVERSTATED": 21,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 13,
+            "UNSUPPORTED": 2
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 4,
+            "OVERSTATED": 7,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 2
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.194,
+          "ci_lower": 0.1126,
+          "ci_upper": 0.2751
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.3093,
+          "ci_lower": 0.2616,
+          "ci_upper": 0.3613
+        }
+      },
+      "deepreview_vs_sea": {
+        "n_aligned_claims": 574,
+        "mae": 0.8055,
+        "accuracy": 0.5331,
+        "cohen_kappa": 0.1301,
+        "weighted_kappa_quadratic": 0.281,
+        "macro_f1": 0.2816,
+        "pearson_r": 0.2892,
+        "spearman_rho": 0.2454,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 260,
+            "OVERSTATED": 55,
+            "AMBIGUOUS": 14,
+            "UNDERSTATED": 14,
+            "UNSUPPORTED": 2
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 88,
+            "OVERSTATED": 35,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 11,
+            "UNSUPPORTED": 4
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 11,
+            "OVERSTATED": 1,
+            "AMBIGUOUS": 4,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 23,
+            "OVERSTATED": 15,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 6,
+            "UNSUPPORTED": 6
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 7,
+            "OVERSTATED": 9,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 8,
+            "UNSUPPORTED": 1
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.2793,
+          "ci_lower": 0.1826,
+          "ci_upper": 0.3698
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.2798,
+          "ci_lower": 0.2286,
+          "ci_upper": 0.3285
+        }
+      },
+      "deepreview_vs_tree": {
+        "n_aligned_claims": 729,
+        "mae": 0.8006,
+        "accuracy": 0.5267,
+        "cohen_kappa": 0.1451,
+        "weighted_kappa_quadratic": 0.276,
+        "macro_f1": 0.352,
+        "pearson_r": 0.2888,
+        "spearman_rho": 0.2764,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 320,
+            "OVERSTATED": 83,
+            "AMBIGUOUS": 6,
+            "UNDERSTATED": 26,
+            "UNSUPPORTED": 8
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 103,
+            "OVERSTATED": 39,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 23,
+            "UNSUPPORTED": 4
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 5,
+            "OVERSTATED": 3,
+            "AMBIGUOUS": 11,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 29,
+            "OVERSTATED": 25,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 10,
+            "UNSUPPORTED": 6
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 5,
+            "OVERSTATED": 7,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 4
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.2749,
+          "ci_lower": 0.1978,
+          "ci_upper": 0.3486
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.3511,
+          "ci_lower": 0.2952,
+          "ci_upper": 0.4016
+        }
+      },
+      "human_vs_reviewer2": {
+        "n_aligned_claims": 517,
+        "mae": 0.9084,
+        "accuracy": 0.4836,
+        "cohen_kappa": 0.1005,
+        "weighted_kappa_quadratic": 0.1085,
+        "macro_f1": 0.2632,
+        "pearson_r": 0.1249,
+        "spearman_rho": 0.1378,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 203,
+            "OVERSTATED": 73,
+            "AMBIGUOUS": 11,
+            "UNDERSTATED": 27,
+            "UNSUPPORTED": 8
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 52,
+            "OVERSTATED": 35,
+            "AMBIGUOUS": 8,
+            "UNDERSTATED": 16,
+            "UNSUPPORTED": 5
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 18,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 1
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 21,
+            "OVERSTATED": 16,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 8,
+            "UNSUPPORTED": 0
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 4,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 2,
+            "UNSUPPORTED": 1
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.1103,
+          "ci_lower": 0.0219,
+          "ci_upper": 0.2019
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.2625,
+          "ci_lower": 0.2167,
+          "ci_upper": 0.3207
+        }
+      },
+      "human_vs_sea": {
+        "n_aligned_claims": 465,
+        "mae": 0.6573,
+        "accuracy": 0.5828,
+        "cohen_kappa": 0.1882,
+        "weighted_kappa_quadratic": 0.3875,
+        "macro_f1": 0.4074,
+        "pearson_r": 0.3838,
+        "spearman_rho": 0.3267,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 229,
+            "OVERSTATED": 53,
+            "AMBIGUOUS": 5,
+            "UNDERSTATED": 5,
+            "UNSUPPORTED": 0
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 66,
+            "OVERSTATED": 22,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 12,
+            "UNSUPPORTED": 3
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 9,
+            "OVERSTATED": 1,
+            "AMBIGUOUS": 10,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 15,
+            "OVERSTATED": 17,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 8,
+            "UNSUPPORTED": 4
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 3,
+            "OVERSTATED": 0,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 2
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.3825,
+          "ci_lower": 0.2863,
+          "ci_upper": 0.4872
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.4015,
+          "ci_lower": 0.3196,
+          "ci_upper": 0.4823
+        }
+      },
+      "human_vs_tree": {
+        "n_aligned_claims": 601,
+        "mae": 0.7809,
+        "accuracy": 0.5391,
+        "cohen_kappa": 0.1454,
+        "weighted_kappa_quadratic": 0.2395,
+        "macro_f1": 0.3186,
+        "pearson_r": 0.2381,
+        "spearman_rho": 0.2172,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 267,
+            "OVERSTATED": 80,
+            "AMBIGUOUS": 7,
+            "UNDERSTATED": 23,
+            "UNSUPPORTED": 5
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 73,
+            "OVERSTATED": 39,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 14,
+            "UNSUPPORTED": 5
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 14,
+            "OVERSTATED": 3,
+            "AMBIGUOUS": 8,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 23,
+            "OVERSTATED": 10,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 9,
+            "UNSUPPORTED": 4
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 3,
+            "OVERSTATED": 3,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 3,
+            "UNSUPPORTED": 1
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.239,
+          "ci_lower": 0.1502,
+          "ci_upper": 0.3345
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.3169,
+          "ci_lower": 0.2678,
+          "ci_upper": 0.374
+        }
+      },
+      "reviewer2_vs_sea": {
+        "n_aligned_claims": 470,
+        "mae": 0.8184,
+        "accuracy": 0.5298,
+        "cohen_kappa": 0.1307,
+        "weighted_kappa_quadratic": 0.1627,
+        "macro_f1": 0.2405,
+        "pearson_r": 0.188,
+        "spearman_rho": 0.173,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 207,
+            "OVERSTATED": 46,
+            "AMBIGUOUS": 9,
+            "UNDERSTATED": 12,
+            "UNSUPPORTED": 1
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 63,
+            "OVERSTATED": 37,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 11,
+            "UNSUPPORTED": 3
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 22,
+            "OVERSTATED": 1,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 1,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 25,
+            "OVERSTATED": 10,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 4,
+            "UNSUPPORTED": 6
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 4,
+            "OVERSTATED": 5,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.1631,
+          "ci_lower": 0.0677,
+          "ci_upper": 0.2608
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.24,
+          "ci_lower": 0.205,
+          "ci_upper": 0.2772
+        }
+      },
+      "reviewer2_vs_tree": {
+        "n_aligned_claims": 573,
+        "mae": 0.7912,
+        "accuracy": 0.5358,
+        "cohen_kappa": 0.1954,
+        "weighted_kappa_quadratic": 0.3051,
+        "macro_f1": 0.3881,
+        "pearson_r": 0.3009,
+        "spearman_rho": 0.2888,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 238,
+            "OVERSTATED": 64,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 20,
+            "UNSUPPORTED": 9
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 79,
+            "OVERSTATED": 41,
+            "AMBIGUOUS": 2,
+            "UNDERSTATED": 13,
+            "UNSUPPORTED": 2
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 10,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 16,
+            "UNDERSTATED": 6,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 23,
+            "OVERSTATED": 17,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 9,
+            "UNSUPPORTED": 6
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 3,
+            "OVERSTATED": 4,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 4,
+            "UNSUPPORTED": 3
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.3025,
+          "ci_lower": 0.21,
+          "ci_upper": 0.3964
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.3857,
+          "ci_lower": 0.3292,
+          "ci_upper": 0.4406
+        }
+      },
+      "sea_vs_tree": {
+        "n_aligned_claims": 526,
+        "mae": 0.7719,
+        "accuracy": 0.5342,
+        "cohen_kappa": 0.1184,
+        "weighted_kappa_quadratic": 0.2969,
+        "macro_f1": 0.2988,
+        "pearson_r": 0.2999,
+        "spearman_rho": 0.2429,
+        "confusion_matrix": {
+          "SUPPORTED": {
+            "SUPPORTED": 242,
+            "OVERSTATED": 75,
+            "AMBIGUOUS": 11,
+            "UNDERSTATED": 24,
+            "UNSUPPORTED": 7
+          },
+          "OVERSTATED": {
+            "SUPPORTED": 62,
+            "OVERSTATED": 28,
+            "AMBIGUOUS": 1,
+            "UNDERSTATED": 17,
+            "UNSUPPORTED": 2
+          },
+          "AMBIGUOUS": {
+            "SUPPORTED": 5,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 3,
+            "UNDERSTATED": 0,
+            "UNSUPPORTED": 0
+          },
+          "UNDERSTATED": {
+            "SUPPORTED": 10,
+            "OVERSTATED": 12,
+            "AMBIGUOUS": 4,
+            "UNDERSTATED": 5,
+            "UNSUPPORTED": 5
+          },
+          "UNSUPPORTED": {
+            "SUPPORTED": 2,
+            "OVERSTATED": 2,
+            "AMBIGUOUS": 0,
+            "UNDERSTATED": 4,
+            "UNSUPPORTED": 3
+          }
+        },
+        "bootstrap_ci_weighted_kappa": {
+          "mean": 0.2952,
+          "ci_lower": 0.1927,
+          "ci_upper": 0.3905
+        },
+        "bootstrap_ci_macro_f1": {
+          "mean": 0.2957,
+          "ci_lower": 0.2345,
+          "ci_upper": 0.359
+        }
+      }
+    },
+    "fleiss_kappa_paper_level": 0.1376,
+    "krippendorff_alpha_paper_level": 0.3793
+  },
+  "run_dirs": [
+    "output/full_conf_results/cyclereview/ICML2025",
+    "output/full_conf_results/deepreview/ICML2025",
+    "output/full_conf_results/human/ICML2025",
+    "output/full_conf_results/reviewer2/ICML2025",
+    "output/full_conf_results/sea/ICML2025",
+    "output/full_conf_results/tree/ICML2025"
+  ]
+}

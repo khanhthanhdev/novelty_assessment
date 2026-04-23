@@ -131,7 +131,7 @@ def process_paper(
     run_task3: bool = False,
     task3_max_related_per_sentence: int = 30,
     task3_max_pairs: Optional[int] = None,
-    task3_aggregate_policy: str = "max",
+    task3_aggregate_policy: str = "top3_relevance",
     task3_max_tokens: int = 800,
     task3_temperature: float = 0.0,
     task3_cache: bool = False,
@@ -407,9 +407,9 @@ def main() -> None:
     parser.add_argument(
         "--task3-aggregate-policy",
         type=str,
-        choices=["max", "mean", "weighted"],
-        default="max",
-        help="Aggregation policy for Task 3 final_score (default: max)",
+        choices=["max", "mean", "weighted", "top3_relevance"],
+        default="top3_relevance",
+        help="Aggregation policy for Task 3 final_score (default: top3_relevance)",
     )
     parser.add_argument(
         "--task3-max-tokens",

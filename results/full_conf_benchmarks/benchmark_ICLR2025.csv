@@ -1,2 +1,0 @@
-models,n_papers_common,phases_evaluated,run_dirs
-"[""cyclereview"", ""deepreview"", ""human"", ""reviewer2"", ""sea"", ""tree""]",0,"[1, 2, 3]","[""output/full_conf_results/cyclereview/ICLR2025"", ""output/full_conf_results/deepreview/ICLR2025"", ""output/full_conf_results/human/ICLR2025"", ""output/full_conf_results/reviewer2/ICLR2025"", ""output/full_conf_results/sea/ICLR2025"", ""output/full_conf_results/tree/ICLR2025""]"

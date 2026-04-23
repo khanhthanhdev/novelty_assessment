@@ -670,7 +670,7 @@ def _aggregate_results(
     pair_results: Sequence[Dict[str, Any]],
     review_sentences: Sequence[Dict[str, str]],
     *,
-    aggregate_policy: str = "max",
+    aggregate_policy: str = "top3_relevance",
 ) -> List[Dict[str, Any]]:
     by_sentence: Dict[str, List[Dict[str, Any]]] = {}
     for result in pair_results:

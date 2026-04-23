@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio" version="26.0.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1600" dy="920" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="2" value="Paper" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eaf3ff;strokeColor=#6c8ebf;fontColor=#203864;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="90" y="240" width="150" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="3" value="Review Text" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eaf3ff;strokeColor=#6c8ebf;fontColor=#203864;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="90" y="340" width="150" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="4" value="Reviewer Output" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eaf3ff;strokeColor=#6c8ebf;fontColor=#203864;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="90" y="440" width="150" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="10" value="Structured Extraction" style="swimlane;startSize=34;container=1;pointerEvents=0;whiteSpace=wrap;html=1;fillColor=#d8dee8;strokeColor=#8894a3;fontStyle=1;fontColor=#2f3b45;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry x="470" y="210" width="420" height="310" as="geometry" />
+        </mxCell>
+
+        <mxCell id="11" value="Normalize and segment inputs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef8eb;strokeColor=#93b97f;fontColor=#2f4f2f;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="10">
+          <mxGeometry x="70" y="70" width="280" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="12" value="Extract claims, comments, flaws, and paper context" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef8eb;strokeColor=#93b97f;fontColor=#2f4f2f;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="10">
+          <mxGeometry x="50" y="145" width="320" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="13" value="Shared structured evidence for all methods" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4d6;strokeColor=#d6b656;fontColor=#5f4a12;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="10">
+          <mxGeometry x="70" y="230" width="280" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="20" value="Depth of Analysis&#xa;Grounding of review claims in evidence" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#efe8c6;strokeColor=#b7af84;fontColor=#463f2a;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="540" y="40" width="280" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="30" value="Multi-dimensional Constructiveness&#xa;Actionability and helpfulness of feedback" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8f4cd;strokeColor=#8dc194;fontColor=#285335;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="980" y="260" width="330" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="40" value="Flaw Identification&#xa;Detection and prioritization of weaknesses" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8eef2;strokeColor=#86cfd2;fontColor=#275b5f;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="80" y="620" width="330" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="50" value="Novelty Assessment&#xa;Verification of novelty claims against prior work" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8d7d7;strokeColor=#c78888;fontColor=#6b4141;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="540" y="620" width="300" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="60" value="PRISM Multi-dimensional Evaluation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f4fa;strokeColor=#8696b0;fontColor=#23364d;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="980" y="620" width="300" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="70" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="2" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="71" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="3" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="72" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="73" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="11" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="74" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="12" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="75" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="13" target="20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="76" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="13" target="30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="77" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.1;exitY=1;exitDx=0;exitDy=0;entryX=0.9;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="13" target="40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="78" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="13" target="50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="79" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="20" target="60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="80" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="30" target="60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="81" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="40" target="60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="82" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="50" target="60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

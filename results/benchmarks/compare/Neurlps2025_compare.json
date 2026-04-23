@@ -1,0 +1,79 @@
+{
+  "n_papers": 200,
+  "avg_mean_score_human": 1.2439,
+  "avg_max_score_human": 1.78,
+  "avg_mean_score_sea": 1.3802,
+  "avg_max_score_sea": 1.5833,
+  "avg_mean_score_tree": 1.2766,
+  "avg_max_score_tree": 1.7533,
+  "avg_mean_score_cyclereview": 1.1118,
+  "avg_max_score_cyclereview": 1.58,
+  "avg_ns_human": 0.811,
+  "avg_sr_human": 0.6146,
+  "avg_ssr_human": 0.612,
+  "avg_ns_sea": 0.845,
+  "avg_sr_sea": 0.6614,
+  "avg_ssr_sea": 0.6614,
+  "avg_ns_tree": 0.8191,
+  "avg_sr_tree": 0.6154,
+  "avg_ssr_tree": 0.6154,
+  "avg_ns_cyclereview": 0.778,
+  "avg_sr_cyclereview": 0.5587,
+  "avg_ssr_cyclereview": 0.5587,
+  "label_distribution_human": {
+    "SUPPORTED": 8105,
+    "UNSUPPORTED": 3074,
+    "AMBIGUOUS": 99,
+    "OVERSTATED": 7
+  },
+  "label_distribution_sea": {
+    "SUPPORTED": 4357,
+    "UNSUPPORTED": 1361,
+    "AMBIGUOUS": 26,
+    "OVERSTATED": 1
+  },
+  "label_distribution_tree": {
+    "SUPPORTED": 6691,
+    "UNSUPPORTED": 2597,
+    "AMBIGUOUS": 25,
+    "OVERSTATED": 3
+  },
+  "label_distribution_cyclereview": {
+    "SUPPORTED": 9568,
+    "UNSUPPORTED": 3768,
+    "AMBIGUOUS": 44,
+    "OVERSTATED": 7
+  },
+  "avg_diff_mean_sea": 0.1363,
+  "avg_diff_max_sea": -0.1967,
+  "avg_diff_mean_tree": 0.0327,
+  "avg_diff_max_tree": -0.0267,
+  "avg_diff_mean_cyclereview": -0.1321,
+  "avg_diff_max_cyclereview": -0.2,
+  "pearson_correlation_matrix_mean": {
+    "human": {
+      "human": 1.0,
+      "sea": 0.3056,
+      "tree": 0.2754,
+      "cyclereview": 0.2437
+    },
+    "sea": {
+      "human": 0.3056,
+      "sea": 1.0,
+      "tree": 0.3008,
+      "cyclereview": 0.3107
+    },
+    "tree": {
+      "human": 0.2754,
+      "sea": 0.3008,
+      "tree": 1.0,
+      "cyclereview": 0.5368
+    },
+    "cyclereview": {
+      "human": 0.2437,
+      "sea": 0.3107,
+      "tree": 0.5368,
+      "cyclereview": 1.0
+    }
+  }
+}

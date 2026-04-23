@@ -140,9 +140,9 @@ def main() -> None:
     parser.add_argument(
         "--aggregate-policy",
         type=str,
-        choices=["max", "mean", "weighted"],
-        default="max",
-        help="Aggregation policy for final_score (default: max)",
+        choices=["max", "mean", "weighted", "top3_relevance"],
+        default="top3_relevance",
+        help="Aggregation policy for final_score (default: top3_relevance)",
     )
     parser.add_argument(
         "--cache",

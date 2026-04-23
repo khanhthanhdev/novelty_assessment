@@ -1,0 +1,797 @@
+\documentclass{article}
+
+% if you need to pass options to natbib, use, e.g.:
+%     \PassOptionsToPackage{numbers, compress}{natbib}
+% before loading neurips_2025
+\PassOptionsToPackage{numbers,compress}{natbib}
+\PassOptionsToPackage{hyphens}{url}
+% The authors should use one of these tracks.
+% Before accepting by the NeurIPS conference, select one of the options below.
+% 0. "default" for submission
+\usepackage{neurips_2026}
+% the "default" option is equal to the "main" option, which is used for the Main Track with double-blind reviewing.
+% 1. "main" option is used for the Main Track
+%  \usepackage[main]{neurips_2025}
+% 2. "position" option is used for the Position Paper Track
+%  \usepackage[position]{neurips_2025}
+% 3. "dandb" option is used for the Datasets & Benchmarks Track
+ % \usepackage[dandb]{neurips_2025}
+% 4. "creativeai" option is used for the Creative AI Track
+%  \usepackage[creativeai]{neurips_2025}
+% 5. "sglblindworkshop" option is used for the Workshop with single-blind reviewing
+ % \usepackage[sglblindworkshop]{neurips_2025}
+% 6. "dblblindworkshop" option is used for the Workshop with double-blind reviewing
+%  \usepackage[dblblindworkshop]{neurips_2025}
+
+% After being accepted, the authors should add "final" behind the track to compile a camera-ready version.
+% 1. Main Track
+ % \usepackage[main, final]{neurips_2025}
+% 2. Position Paper Track
+%  \usepackage[position, final]{neurips_2025}
+% 3. Datasets & Benchmarks Track
+ % \usepackage[dandb, final]{neurips_2025}
+% 4. Creative AI Track
+%  \usepackage[creativeai, final]{neurips_2025}
+% 5. Workshop with single-blind reviewing
+%  \usepackage[sglblindworkshop, final]{neurips_2025}
+% 6. Workshop with double-blind reviewing
+%  \usepackage[dblblindworkshop, final]{neurips_2025}
+% Note. For the workshop paper template, both \title{} and \workshoptitle{} are required, with the former indicating the paper title shown in the title and the latter indicating the workshop title displayed in the footnote.
+% For workshops (5., 6.), the authors should add the name of the workshop, "\workshoptitle" command is used to set the workshop title.
+% \workshoptitle{WORKSHOP TITLE}
+
+% "preprint" option is used for arXiv or other preprint submissions
+ % \usepackage[preprint]{neurips_2025}
+
+% to avoid loading the natbib package, add option nonatbib:
+%    \usepackage[nonatbib]{neurips_2025}
+
+\usepackage[utf8]{inputenc} % allow utf-8 input
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
+\usepackage[hypertexnames=false]{hyperref}       % hyperlinks
+\usepackage{url}            % simple URL typesetting
+\usepackage{xurl}
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsmath}
+\usepackage{amsfonts}       % blackboard math symbols
+\usepackage{nicefrac}       % compact symbols for 1/2, etc.
+\usepackage{microtype}      % microtypography
+\usepackage{xcolor}         % colors
+\usepackage{graphicx}
+\usepackage{tabularray}
+\usepackage{float}
+\usepackage{soul}
+
+\newcommand{\binh}[1]{{\textbf{\color{orange}{Binh: #1}}}}
+\newcommand{\duy}[1]{{\textbf{\color{red}{Duy: #1}}}}
+\newcommand{\ks}[1]{\textcolor{blue}{[ks: #1]}}
+
+
+% Note. For the workshop paper template, both \title{} and \workshoptitle{} are required, with the former indicating the paper title shown in the title and the latter indicating the workshop title displayed in the footnote. 
+\title{PRISM: A Multi-Dimensional Benchmark for Evaluating LLM Peer Reviewers}
+
+
+% The \author macro works with any number of authors. There are two commands
+% used to separate the names and addresses of multiple authors: \And and \AND.
+%
+% Using \And between authors leaves it to LaTeX to determine where to break the
+% lines. Using \AND forces a line break at that point. So, if LaTeX puts 3 of 4
+% authors names on the first line, and the last on the second line, try using
+% \AND instead of \And before the third author name.
+
+
+\author{%
+  UROP \\
+  Department of Computer Science\\
+  VinUniversity\\
+  Gia Lam, Hanoi 10100 \\
+  \texttt{urop@vinuni.edu.vn} \\
+  % examples of more authors
+  % \And
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+  % \AND
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+  % \And
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+  % \And
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+}
+
+
+\begin{document}
+
+
+\maketitle
+
+
+\begin{abstract}
+  The exponential growth in manuscript submissions to major machine learning venues has intensified interest in LLM-based automated peer reviewers. Yet their evaluation remains poorly understood: existing benchmarks rely on surface-level metrics such as ROUGE and BLEU, or unconstrained LLM-as-judge prompting, which reward linguistic fluency over scientific reasoning. A generated review may thus sound authoritative while missing a fatal flaw, hallucinating a weakness, or misjudging a paper's novelty.                        
+                              
+  We introduce \textbf{PRISM} (\textbf{P}eer \textbf{R}eview \textbf{I}ntelligence via \textbf{S}tructured \textbf{M}ulti-dimensional assessment), a benchmarking framework that evaluates LLM reviewers---not the papers they review---against human expert across four dimensions: \textbf{Depth of Analysis}, \textbf{Novelty Assessment}, \textbf{Flaw Identification}, and \textbf{Multi-dimensional Constructiveness}. Each dimension is operationalized through dedicated pipelines grounded in argument mining, retrieval-augmented verification, and consensus-based scoring. 
+  
+  We apply PRISM to benchmark five leading automated reviewer systems---TreeReview, Reviewer2, SEA-E, CycleReviewer and DeepReview---on a stratified corpus spanning ICLR, ICML, and NeurIPS. \duy{TODO: insert key results here}                                                      
+  
+  Our findings expose structured failure modes that aggregate metrics conceal, offering concrete guidance for the responsible deployment and targeted improvement of LLM reviewers in scientific decision-making.      
+\end{abstract}
+
+
+\section{Introduction}
+\label{sec:intro}
+
+% The scientific peer review system is the bedrock of academic integrity and quality assurance. However, the exponential growth in manuscript submissions across major machine learning and artificial intelligence venues (e.g., NeurIPS, ICLR, ICML) has placed unprecedented strain on the scientific community, leading to overwhelmed reviewers, delayed decisions and inconsistent review quality \cite{challenges, liang2023monitoring}. In response to this crisis, Large Language Models (LLMs) have emerged as a promising tool to assist in the peer review process. Recent advancements have transitioned LLMs from simple proofreading utilities to autonomous, sophisticated reviewer agents capable of drafting comprehensive critiques \cite{liang2023largelanguagemodelsprovide, Wang_2024, yu-etal-2024-automated-SEA}. 
+
+The scientific peer review system is the cornerstone of academic integrity, yet it is      
+under mounting strain. Submission volumes at major machine learning venues have grown       
+at an alarming rate---NeurIPS received 1,678 submissions in 2014 and 17,491 in 2024,        
+a more than tenfold increase in a single decade, with a further 38\% surge in               
+2025~\cite{neurips2025blog, challenges}. ICML saw a 44.9\% year-on-year jump between 2023 and 2024 alone~\cite{icml2023stats, icml2024stats}. This growth far outpaces the supply of qualified reviewers, contributing to documented inconsistencies: studies suggest that as many as 23\% of acceptance decisions may change depending purely on reviewer assignment~\cite{liang2023monitoring}.           
+In response, Large Language Models (LLMs) have moved rapidly from proofreading aids to      
+autonomous reviewer agents capable of drafting comprehensive critiques---and their          
+deployment is no longer theoretical. Estimates indicate that 17--21\% of reviews at         
+recent top-tier venues already involve LLM assistance~\cite{liang2023largelanguagemodelsprovide,              
+Wang_2024, iclr2026policy}, prompting venues to adopt a patchwork of policies ranging       from outright bans to mandatory disclosure. 
+
+% A surge of specialized automated reviewer baselines has recently been proposed to tackle this task. Systems such as TreeReview \cite{chang-etal-2025-treereview}, Reviewer2 \cite{gao2024reviewer2optimizingreviewgeneration}, SEA-E \cite{yu-etal-2024-automated-SEA}, and DeepReview \cite{zhu-etal-2025-deepreview} leverage complex prompting strategies and various backbone architectures to generate feedback that mimics human meta-reviewers. While these systems demonstrate impressive linguistic fluency, their rapid proliferation raises fundamental concerns regarding their scientific rigor: \textit{How deeply can these models truly comprehend a paper's methodological nuances, and how accurately can they judge its novelty within the broader context of existing literature?}
+A surge of specialized automated reviewer systems has emerged to meet this demand.
+TreeReview~\cite{chang-etal-2025-treereview}, Reviewer2~\cite{gao2024reviewer2optimizingreviewgeneration},
+SEA-E~\cite{yu-etal-2024-automated-SEA}, DeepReview~\cite{zhu-etal-2025-deepreview},
+and CycleReviewer~\cite{cyclereviewer} each target a distinct limitation of naive prompting:
+shallow feedback, context loss over long documents, lack of novelty verification, or
+insufficient multi-dimensional evaluation criteria. While these systems demonstrate
+impressive linguistic fluency, their rapid proliferation raises a question that has
+received little rigorous attention: 
+
+\textit{How deeply can these models truly
+comprehend a paper's methodological nuances, and how accurately can they judge its
+novelty within the broader context of existing literature?}
+
+% Currently, the evaluation of these LLM reviewers remains a critical bottleneck. Most existing literature relies on traditional natural language processing metrics (e.g., ROUGE, BLEU) or generic, unconstrained LLM-as-a-judge prompting to compare generated text with human reviews \cite{liu-etal-2023-g, zheng2023judging}. These approaches are fundamentally flawed for academic peer review, as they suffer from well-documented evaluator biases—often rewarding superficial stylistic coherence and verbosity rather than actual scientific soundness \cite{wang-etal-2024-large-language-models-fair}. Consequently, a generated review might sound highly authoritative and confident while entirely missing a fatal mathematical flaw, hallucinating a non-existent weakness, or failing to grasp the true theoretical contribution of the work \cite{dziri2023faithfatelimitstransformers, survey_hallucination, llmfeedback}. There is an urgent need for a standardized, multi-dimensional benchmarking protocol that probes the cognitive depth of automated reviewers rather than their mere formatting.
+Currently, the evaluation of LLM reviewers remains a critical bottleneck. Most
+existing work relies on traditional NLP metrics such as ROUGE and BLEU, or on
+unconstrained LLM-as-a-judge prompting, to compare generated reviews against human
+references~\cite{zheng2023judging}. These approaches are fundamentally
+misaligned with the demands of scientific peer review: n-gram overlap metrics reward
+lexical surface similarity and are blind to factual accuracy, logical coherence, and
+citation correctness---precisely the dimensions that determine review quality. Generic
+LLM-as-judge prompting, meanwhile, suffers from well-documented biases toward
+verbosity and stylistic fluency over substantive depth~\cite{wang-etal-2024-large-language-models-fair}.
+The practical consequence is stark: empirical evaluations find that 38--48\% of
+AI-generated review comments are rated as highly inaccurate by domain
+experts~\cite{llmfeedback}, yet surface-level metrics cannot detect this failure.
+A generated review may score well on BLEU while hallucinating a non-existent
+weakness, missing a fatal mathematical flaw, or misjudging whether a contribution
+is truly novel~\cite{dziri2023faithfatelimitstransformers, survey_hallucination}.
+There is an urgent need for a standardized, multi-dimensional protocol that probes
+the \textit{cognitive depth} of automated reviewers---not their prose.
+
+% In light of these challenges, we propose the \textbf{Unified Pipeline}, a comprehensive evaluation framework designed not to judge the submitted papers, but to systematically benchmark the LLM Reviewers themselves. Rather than developing another generative reviewer, we formulate a rigorous methodology to assess the true utility of existing baselines. By leveraging state-of-the-art frontier models as analytical judges, our pipeline maps the capability frontier of LLM reviewers against human expert . Our evaluation scrutinizes generated reviews across granular, scientifically critical dimensions: \textit{Depth of Analysis}, \textit{Flaw Identification}, \textit{Novelty Assessment}, \textit{Prioritization of Major Issues}, and \textit{Author Guidelines Adherence}. 
+In light of these challenges, we introduce \textbf{PRISM} (\textbf{P}eer \textbf{R}eview
+\textbf{I}ntelligence via \textbf{S}tructured \textbf{M}ulti-dimensional assessment),
+a comprehensive benchmarking framework designed not to judge submitted papers, but to
+systematically evaluate LLM reviewers themselves. Rather than proposing yet another
+generative reviewer, PRISM formulates a rigorous methodology to assess the true utility
+of existing systems. Using state-of-the-art frontier models as analytical judges, PRISM
+maps the capability frontier of LLM reviewers against human expert  across
+four scientifically critical dimensions: \textbf{Depth of Analysis},
+\textbf{Novelty Assessment}, \textbf{Flaw Identification and Prioritization}, and \textbf{Multi-dimensional Constructiveness}. Each
+dimension is operationalized through a dedicated evaluation pipeline---grounded in
+argument mining, retrieval-augmented verification, and consensus-based scoring---
+moving beyond formatting to probe reviewer competence where it matters most.
+
+% By systematically evaluating leading baselines (TreeReview, Reviewer2, SEA-E, DeepReview) through our Unified Pipeline, we identify where current LLM reviewers excel in scalability and diagnose severe failure modes that require targeted interventions. The key contributions of this work are summarized as follows:
+ We apply PRISM to benchmark five leading automated reviewer systems---TreeReview, Reviewer2, SEA-E, DeepReview, and CycleReviewer---on a stratified corpus of papers drawn from ICLR, ICML, and NeurIPS, using expert human reviews as the definitive reference.
+\duy{TODO: Insert key results here once all dimensions are finalized.}
+%   "Our analysis reveals a nuanced capability profile: LLM reviewers [strength X]
+%    but systematically fail at [weakness Y], with the sharpest gap observed in
+%    [dimension Z]. Critically, [key insight], suggesting that LLMs are best
+%    positioned as [deployment recommendation] rather than wholesale replacements
+%    for human reviewers."
+Our findings expose structured failure modes that aggregate metrics conceal and offer concrete, actionable guidance for the responsible deployment and targeted improvement of LLM reviewers in scientific decision-making.
+
+% \begin{itemize}
+%     \item \textbf{A Novel Benchmarking Framework:} We introduce the Unified Pipeline, a multi-dimensional LLM-as-a-judge framework specifically designed to evaluate automated peer reviews, moving beyond surface-level metrics to assess structural soundness and scientific accuracy.
+%     \item \textbf{Comprehensive  Dataset:} We curate a high-quality dataset of manuscripts and corresponding expert human reviews to serve as a robust reference point for evaluating automated systems.
+%     \item \textbf{Granular Aspect-Based Evaluation:} We define and operationalize critical evaluation dimensions, notably highlighting the models' capabilities and limitations in \textit{Flaw Identification} and \textit{Novelty Assessment}.
+%     \item \textbf{Extensive Baseline Analysis:} We conduct a thorough benchmarking of current state-of-the-art LLM reviewer systems, providing actionable insights into their cognitive blind spots, hallucination rates, and practical deployment viability for future scientific decision-making.
+% \end{itemize}
+\binh{I think the fisrt insight we should highlight is that we have done a thorough evaluation of human vs LLM reviewer}
+The key contributions of this work are as follows:
+\begin{itemize}
+  \item \textbf{PRISM: A Novel Benchmarking Framework.} We introduce PRISM, a multi-dimensional LLM-as-a-judge framework specifically designed to evaluate  automated peer reviews, moving beyond surface-level metrics to probe structural soundness, scientific accuracy, and cognitive depth.
+
+  \item \textbf{Comprehensive Dataset.} We curate a high-quality, stratified corpus of manuscripts and corresponding expert human reviews spanning ICLR, ICML, and NeurIPS, serving as a robust reference for evaluating automated systems.
+
+  \item \textbf{Granular Aspect-Based Evaluation.} We define and operationalize four evaluation dimensions with dedicated pipelines, notably exposing systematic limitations in \textit{Novelty Assessment} and \textit{Depth of Analysis} that prior work has not measured.
+
+  \item \textbf{Extensive Baseline Analysis.} We conduct a thorough benchmarking of five state-of-the-art LLM reviewer systems, providing actionable insights into their cognitive blind spots, hallucination rates, and practical deployment viability for scientific decision-making.
+\end{itemize}
+
+\section{Problem setting and evaluation goals}
+\label{sec:problem_scope}
+
+\binh{I'm not sure all of this is needed. The paper is on benchmark + evaluation track, we just need to keep the numbers + insights from it clear and avoid those unnecessary formalism.}
+
+\subsection{Problem Setting}
+
+The fundamental challenge in benchmarking automated peer reviewers lies in the highly subjective, domain-specific, and unstructured nature of scientific critiques. While existing literature often treats LLMs as either pure text generators or generic evaluators, assessing a scientific peer review requires measuring cognitive depth rather than mere linguistic fluency.
+
+To systematically evaluate this, we formalize the peer review benchmarking process. Let $P$ denote a submitted scientific manuscript. In our setting, an LLM-based reviewer baseline $\mathcal{M}$ processes $P$ to generate an automated review, denoted as $R_{LLM} = \mathcal{M}(P)$. Simultaneously, we possess a high-quality human expert review $R_{human}$ corresponding to the same manuscript $P$, which serves as our reference .
+
+The central problem addressed in this work is to construct a multi-dimensional evaluation function, denoted as $\mathcal{E}$. Rather than relying on superficial n-gram matching metrics (like ROUGE) or unconstrained prompting, our framework requires $\mathcal{E}$ to process the generated review, the human reference, and the original paper to output a comprehensive capability profile:
+$$ \mathcal{S} = \mathcal{E}(R_{LLM}, R_{human}, P) $$
+where $\mathcal{S}$ represents a set of quantitative scores spanning diverse cognitive aspects. The goal of our benchmarking protocol is to design $\mathcal{E}$ such that it accurately measures the analytical gap between $R_{LLM}$ and $R_{human}$, specifically penalizing logical fallacies, hallucinated flaws, and superficial summarization. 
+
+\subsection{Evaluation Goals}
+To operationalize the evaluation function $\mathcal{E}$, we define four core objectives that our benchmark aims to measure:
+
+\begin{itemize}
+    \item \textbf{Goal 1: Assessing Analytical Depth:} To evaluate whether $R_{LLM}$ goes beyond surface-level summarization to provide a logically structured critique of the paper's methodology and claims, backed by specific, well-grounded premises.
+    
+    \item \textbf{Goal 2: Accurate Identification and Prioritization of Flaws:} To quantify the model's ability to pinpoint critical scientific errors while rigorously penalizing hallucinations, and to ensure it correctly prioritizes fatal methodological concerns over minor textual anomalies.
+    
+    \item \textbf{Goal 3: Contextualizing Novelty and Contributions:} To determine how well $R_{LLM}$ situates the paper's claimed contributions relative to retrievable prior literature, verifying whether its novelty judgments are evidence-grounded rather than merely asserted.
+    
+    \item \textbf{Goal 4: Evaluating Multi-Dimensional Constructiveness:} To assess how helpfully the critiques are communicated. This goal quantifies the model's ability to synthesize feedback that is not only specific and well-justified, but also highly actionable, solution-oriented and delivered with a professional, encouraging tone.
+\end{itemize}
+
+\section{Related work}
+\label{sec:related_work}
+\paragraph{LLM-based Reviewer Systems.}
+The rapid progress of large language models has spawned a growing family of specialized
+automated reviewing systems. One line of work improves review quality through structured
+reasoning: TreeReview~\cite{chang-etal-2025-treereview} decomposes evaluation into a
+hierarchical tree of questions that are recursively refined and aggregated, while
+DeepReview~\cite{zhu-etal-2025-deepreview} emulates the slow, deliberate thinking process of
+expert reviewers. A complementary line focuses on optimizing the generation pipeline
+itself: Reviewer2~\cite{gao2024reviewer2optimizingreviewgeneration} trains a two-stage model that first predicts
+review aspects and then conditions generation on them, and SEA~\cite{yu-etal-2024-automated-SEA}
+standardizes heterogeneous review data before fine-tuning dedicated evaluation and
+analysis modules. Multi-agent collaboration offers yet another angle;
+CycleReviewer~\cite{cyclereviewer} pairs a research agent with a reviewer
+agent in an iterative preference-training loop. Despite producing increasingly fluent
+feedback, none of these systems are evaluated along the multi-dimensional, scientifically
+grounded axes that matter most to the research community. PRISM does not propose another
+reviewer; it provides the missing evaluation framework to rigorously assess these systems
+across scientifically critical dimensions.
+
+\paragraph{Evaluation of AI-Generated Reviews.}
+Evaluating AI-generated reviews is a distinct challenge from generating them.
+Early work relied on lexical overlap metrics---ROUGE~\citep{lin-2004-rouge} and
+BLEU~\citep{papineni-etal-2002-bleu}---that reward surface similarity with reference
+reviews but are blind to scientific reasoning quality.
+Liang et. al.~\citep{liang2023monitoring} advanced beyond surface metrics by measuring point-level overlap between LLM and human feedback, finding comparable coverage but systematic gaps in methodological depth.
+The LLM-as-judge paradigm~\citep{liu-etal-2023-g,zheng2023judging} offers richer
+evaluation, but introduces well-documented biases---position~\citep{zheng2023large},
+verbosity~\citep{saito2023verbosity}, and self-enhancement~\citep{panickssery2024llm}---that
+are especially problematic when scientific rigor, not linguistic fluency, is the target.
+ReviewEval~\citep{garg-etal-2025-revieweval} is the most structured prior framework,
+defining six evaluation dimensions including depth of analysis, constructiveness, and
+guideline adherence; however, all but one dimension are scored via LLM rubric prompting,
+and the benchmark covers only 16 papers and three reviewer systems.
+RottenReviews~\citep{ebrahimi2025rottenreviews} and the focus-level framework of Shin et. al.~\citep{focuslevel2025} study failure patterns and distributional biases in LLM reviews,
+but neither provides a reusable, per-review scoring protocol.
+
+\textbf{PRISM} departs from rubric-prompted LLM judging across the board: each of our four dimensions is operationalized via a dedicated, verifiable pipeline---argument mining for depth, retrieval-augmented claim verification for novelty, consensus-weighted scoring for flaw identification, severity atomization for prioritization, and semantic rule matching for guideline adherence---and is benchmarked at scale across 1{,}000 papers and five reviewer systems of top AI/ML venues.
+
+\section{Benchmarking Protocol}
+\label{sec:method}
+
+\begin{figure}[th]
+    \centering
+    \includegraphics[width=1.0\linewidth]{images/unified_diagram.png}
+    \caption{Unified flow of PRISM. \binh{Please redraw the figure and change the font to bigger one}}
+    \label{fig:overall_flow}
+\end{figure}
+
+% \subsection{Data Collection \& Ground Truth}
+
+
+\subsection{PRISM: Peer Review Intelligence via Structurred Multi-dimensional assessment}
+
+Evaluating the efficacy of LLM as scientific peer reviewers requires moving beyond superficial text-generation metrics to assess the substantive, academic value of their critiques. To this end, we propose \textbf{PRISM} (\textbf{P}eer \textbf{R}eview \textbf{I}ntelligence via \textbf{S}tructured \textbf{M}ulti-dimensional assessment), a unified evaluation pipeline designed to systematically dissect and quantify the quality of LLM-generated reviews. Rather than relying on a monolithic or holistic score, PRISM evaluates reviews across four critical, independent dimensions that mirror the criteria used by human expert panels: (1) \textit{Depth of Analysis}, which measures the explicit grounding of claims in factual premises; (2) \textit{Novelty Assessment}, evaluating whether the model's novelty judgments are grounded in retrievable prior work and appropriately contextualize the paper's contributions; (3) \textit{Flaw Identification}, assessing the detection of methodological weaknesses; and (4) \textit{Multi-Dimensional Constructiveness}, quantifying the actionability and helpfulness of the feedback provided to authors. The subsequent sections detail the computational formulations and workflows for each of these dimensions.
+
+
+\subsubsection{Depth of Analysis}
+A high-quality scientific review is characterized not merely by the presence of critical claims, but by the substantial evidence supporting them. We define the \textit{Depth of Analysis} (DoA) as the degree to which a reviewer substantiates their subjective judgments with objective, well-grounded premises. A shallow review relies heavily on generic statements without justification, whereas a profound critique demonstrates a rigorous comprehension of the manuscript by backing its arguments with specific, verifiable evidence.
+
+To systematically quantify this dimension, we design an automated pipeline rooted in Argument Mining, as illustrated in Figure \ref{fig:overall_flow}. The evaluation process leverages an LLM-as-a-Judge paradigm and is executed in three distinct phases:
+
+\begin{itemize}
+    \item \textbf{Phase 1: Preprocessing \& Segmentation.} The core sections of the peer review (e.g., Summary, Strengths, Weaknesses) are extracted and atomized into distinct Argumentative Discourse Units (ADUs).
+    \item \textbf{Phase 2: Argument Classification.} We classify the argumentative role of each ADU as either a \textit{Claim} (a conclusion or point of contention) or a \textit{Premise} (supporting evidence). Concurrently, the specific aspect addressed by the argument (Novelty, Methodology, Experiments, and Clarity) is identified.
+    \item \textbf{Phase 3: Evidence Grounding Score.} We isolate the identified premises to evaluate their persuasiveness. The LLM judge assesses the grounding of each premise on a discrete scale: Level 0 (Vague/Generic), Level 1 (Internal Grounding referencing the manuscript), or Level 2 (External Grounding referencing broader scientific literature). 
+\end{itemize}
+
+% \begin{figure}[h]
+%     \centering
+%     \includegraphics[width=1.0\linewidth]{images/doA_pipeline.png}
+%     \caption{Overall flow of Depth of Analysis}
+%     \label{fig:DoA_flow}
+% \end{figure}
+
+To mathematically quantify DoA, we formulate a composite score balancing both the quantity and quality of the provided evidence. Let $A$ be the set of all extracted ADUs, $P \subseteq A$ be the subset classified as Premises, and $g(p) \in \{0, 1, 2\}$ denote the discrete grounding level of a premise $p$. The final DoA score is computed as the harmonic mean (analogous to the F1-score) of the \textit{Premise Ratio} ($R_{premise}$) and the normalized \textit{Average Grounding Score} ($S_{depth}$):
+
+\begin{equation}
+    DoA = 2 \cdot \frac{R_{premise} \cdot S_{depth}}{R_{premise} + S_{depth}} \quad \text{where} \quad R_{premise} = \frac{|P|}{|A|} \quad \text{and} \quad S_{depth} = \frac{1}{2|P|} \sum_{p \in P} g(p)
+\end{equation}
+
+Here, $S_{depth}$ is normalized by the maximum possible grounding level ($g_{max}=2$) to ensure scale compatibility $\in [0, 1]$. To prevent undefined mathematical operations, if a review contains no premises ($|P| = 0$), the DoA score evaluates strictly to $0$. This formulation explicitly requires reviewers to excel in both the proportion and the rigorousness of their evidence.
+
+
+\subsubsection{Novelty Assessment}
+
+Inspired by the OpenNovelty framework~\cite{zhang2026opennovelty}, our evaluation verifies whether a reviewer's novelty judgments are grounded in retrievable prior work rather than certifying the manuscript's objective novelty. Given a paper and a review, the pipeline determines if claims (e.g., ``this is incremental'') are actually supported by the literature. As shown in Figure~\ref{fig:overall_flow}, the process comprises three stages:
+
+\begin{itemize}
+    \item \textbf{Stage 1: Structured Extraction.} A constrained LLM extracts the paper's core task, contribution anchors, key terms, and salient entities. Concurrently, it extracts a set of verbatim novelty claims $\mathcal{C} = \{c_1, \ldots, c_n\}$ from the review.
+    \item \textbf{Stage 2: Targeted Retrieval.} Using these extracted task/contribution anchors and auxiliary terms, we build deterministic Semantic Scholar queries without further LLM intervention. The raw results are deduplicated, filtered to prior publications, and diversified via Maximal Marginal Relevance to form a candidate prior-work pool $\mathcal{B} = \{b_1, \ldots, b_k\}$.
+    \item \textbf{Stage 3: Verification.} For each pair $(c_i, b_j)$, an LLM judge compares the review claim against the reviewed paper context (abstract + introduction) and the candidate prior work (title + abstract), returning a normalized evidence-support score $s(c_i, b_j) \in \{-2, -1,  0, +1, +2\}$ ranging from \textit{contradicted} to \textit{fully aligned}.
+\end{itemize}
+
+% \begin{figure}[!h]
+%     \centering
+%     \includegraphics[width=1.0\linewidth]{images/novelty_pipeline.png}
+%     \caption{Overall flow of Novelty Assessment.}
+%     \label{fig:Novelty}
+% \end{figure}
+
+\paragraph{Aggregation \& Metrics.}
+Because each claim is evaluated against multiple candidates, we compute a single claim score $S_{\mathrm{claim}}(c_i)$ using a relevance-weighted top-3 policy ($\mathcal{T}_i$) to mitigate optimistic inflation. Let $r_j$ denote the retrieval relevance of candidate $b_j$:
+\begin{equation}
+    S_{\mathrm{claim}}(c_i) = \frac{\sum_{j \in \mathcal{T}_i} s(c_i,b_j) \, r_j}{\sum_{j \in \mathcal{T}_i} r_j}
+\end{equation}
+
+At the review level, we compute the mean claim score $\bar{S} = \frac{1}{n}\sum_{i=1}^{n} S_{\mathrm{claim}}(c_i)$. From this, we derive three normalized metrics: the overall Normalized Score ($NS \in [0,1]$), the Support Rate ($SR$), and the Strict Support Rate ($SSR$):
+\begin{equation}
+    NS(R) = \frac{\bar{S} + 2}{4}, \quad SR(R) = \frac{|\{c_i \in \mathcal{C}: S_{\mathrm{claim}}(c_i) \ge 1\}|}{n}, \quad SSR(R) = \frac{|\{c_i \in \mathcal{C}: S_{\mathrm{claim}}(c_i) = 2\}|}{n}
+\end{equation}
+
+Collectively, these metrics capture whether a reviewer's assessment is justified by the retrievable literature, distinguishing between well-grounded critiques, partial matches, and unsupported hallucinations.
+
+
+% \subsubsection{Novelty Assessment}
+
+% Novelty assessment in peer review differs fundamentally from novelty assessment of the paper itself. Our goal is not to certify whether a manuscript is objectively novel; rather, we evaluate whether a reviewer's \emph{novelty judgments} are grounded in retrievable prior-work evidence. Given a paper $P$ and a review $R$, the task is therefore to determine whether statements such as ``this contribution is incremental,'' ``this is similar to prior work,'' or ``the main novelty lies in X'' are actually supported by the literature.
+
+% % \begin{figure}[!h]
+% %     \centering
+% %     \includegraphics[width=1.0\linewidth]{images/novelty_pipeline.png}
+% %     \caption{Overall flow of Novelty Assessment.}
+% %     \label{fig:Novelty}
+% % \end{figure}
+
+% As shown in Figure~\ref{fig:Novelty}, the pipeline consists of three stages.
+
+% \paragraph{Stage 1: Structured extraction.}
+% We first process the paper--review pair with a constrained LLM extractor. On the paper side, the system extracts a \texttt{core\_task}, one to three atomic \texttt{contributions}, a list of \texttt{key\_terms}, and \texttt{must\_have\_entities} such as models, datasets, or metrics. On the review side, it extracts a set of novelty claims
+% \begin{equation}
+%     \mathcal{C} = \{c_1, \ldots, c_n\},
+% \end{equation}
+% where each claim stores the verbatim review text, a stance label, confidence language, and any explicit prior-work mentions. To reduce hallucination, the implementation enforces verbatim matching between extracted claims and the source review whenever strict review filtering is enabled. Citation-like strings, including arXiv IDs, DOIs, URLs, and bracketed references, are also recovered with deterministic regular expressions.
+
+% \paragraph{Stage 2: Targeted prior-work retrieval.}
+% We then build a candidate prior-work pool without using any LLM calls. For each extracted contribution, we form a compact query by combining the paper's core task with the contribution name and salient entities. These queries are sent to the Semantic Scholar Graph API, which returns titles, abstracts, venues, years, and retrieval scores. The raw candidate set is normalized, deduplicated with approximate title--abstract matching, filtered to remove non-technical artifacts such as editorials or errata, and restricted by publication year so that only work published no later than the reviewed paper can serve as evidence. Finally, we apply maximal marginal relevance to obtain a diversified top-$k$ candidate pool
+% \begin{equation}
+%     \mathcal{B} = \{b_1, \ldots, b_k\}.
+% \end{equation}
+% This stage aims to maximize relevant evidence coverage while limiting redundancy.
+
+% \paragraph{Stage 3: Claim--evidence verification.}
+% For every pair $(c_i, b_j)$, an LLM judge receives: (i) the novelty claim from the review, (ii) the paper's abstract and introduction, and (iii) the candidate prior work's title and abstract. The judge returns a structured verdict along an evidence-support axis,
+% \begin{equation}
+%     s(c_i, b_j) \in \{+2, +1, 0, -2\},
+% \end{equation}
+% where $+2$ denotes \textit{aligned} evidence, $+1$ denotes \textit{partial} support, $0$ denotes \textit{insufficient} evidence, and $-2$ denotes \textit{contradicted}. The system additionally records a calibration label (\textit{accurate}, \textit{overstated}, \textit{understated}, or \textit{N/A}) for analysis, though this auxiliary signal is not used in the primary aggregation.
+
+% \paragraph{Claim-level aggregation.}
+% Because each claim is compared against multiple retrieved papers, we aggregate pairwise scores into a single claim score. Let $r_j$ denote the retrieval relevance of candidate $b_j$. We adopt a relevance-weighted top-3 policy to reduce the optimistic inflation induced by a simple max operator over large candidate pools. The final score for claim $c_i$ is
+% \begin{equation}
+%     S_{\mathrm{claim}}(c_i) =
+%     \frac{\sum_{j \in \mathcal{T}_i} s(c_i,b_j) \, r_j}
+%          {\sum_{j \in \mathcal{T}_i} r_j},
+% \end{equation}
+% where $\mathcal{T}_i$ is the set of the three highest-relevance candidates for claim $c_i$. If explicit relevance scores are unavailable, the implementation falls back to the three most decisive evidence items ranked by $|s(c_i,b_j)|$. This design rewards strong evidence from highly relevant prior work while remaining robust to isolated spurious matches.
+
+% \paragraph{Review-level metrics.}
+% We summarize novelty-assessment quality at the review level with three normalized metrics over the extracted claims. Let
+% \begin{equation}
+%     \bar{S} = \frac{1}{n}\sum_{i=1}^{n} S_{\mathrm{claim}}(c_i)
+% \end{equation}
+% be the mean claim score. We define the normalized novelty score as
+% \begin{equation}
+%     NS(R) = \frac{\bar{S} + 2}{4},
+% \end{equation}
+% which maps the evidence scale from $[-2,2]$ into $[0,1]$. We further report the support rate
+% \begin{equation}
+%     SR(R) = \frac{|\{c_i \in \mathcal{C}: S_{\mathrm{claim}}(c_i) \ge 1\}|}{n},
+% \end{equation}
+% and the strict support rate
+% \begin{equation}
+%     SSR(R) = \frac{|\{c_i \in \mathcal{C}: S_{\mathrm{claim}}(c_i) = 2\}|}{n}.
+% \end{equation}
+% Together, $NS$, $SR$, and $SSR$ distinguish between reviews whose novelty judgments are broadly evidence-grounded, reviews that only partially match the literature, and reviews that make confident novelty claims without adequate support.
+
+% \paragraph{Interpretation.}
+% A crucial point is that this pipeline verifies \emph{evidence grounding}, not absolute novelty. The absence of a contradicting paper does not prove that a positive novelty claim is correct, and the presence of a related paper does not automatically invalidate a contribution. Instead, the metric captures whether the reviewer's novelty assessment is justified by the evidence that can be retrieved and matched to the claim.
+\subsubsection{Flaw Identification \& Prioritization }
+
+Effective peer review requires not only accurately diagnosing scientific errors but also strategically ranking them. Our framework evaluates diagnostic precision by verifying the factual grounding of raised issues, filtering out hallucinated critiques, and categorizing the valid findings into \textit{Critical} flaws versus \textit{Minor} anomalies. Crucially, we evaluate \textit{Prioritization} by measuring the sequential presentation of these critiques. Since authors naturally allocate their attention to issues encountered first, a high-quality review must surface fatal flaws immediately, ensuring that pressing vulnerabilities are not buried beneath trivial formatting complaints.
+
+% \begin{figure}[h]
+%     \centering
+%     \includegraphics[width=1.0\linewidth]{images/Flaw.png}
+%     \caption{Overall flow of Flaw Identification}
+%     \label{fig:flaw_identification}
+% \end{figure}
+
+\begin{itemize}
+    \item \textbf{Phase 1: Concurrent Flaw Extraction.} We isolate the critical review sections (e.g., Summary, Weaknesses, Questions) from both human reviews and the evaluated LLM review. An LLM parses these sections concurrently to extract distinct "flaw arguments" (i.e., specific criticisms regarding the manuscript).
+    
+    \item \textbf{Phase 2: Contextual Verification \& Consensus Ground Truth.} A fundamental challenge in evaluating flaw identification is that the absolute number of flaws in a manuscript is inherently unobservable. To address this, we establish a relative ground truth through a consensus mechanism. Grounded in the actual paper context, an LLM judge evaluates the extracted flaws from both human and LLM reviewers. Invalid or hallucinated flaws are discarded. The verified findings are then merged into a comprehensive consensus ground truth and classified by severity into either \textit{Critical} (e.g., methodological errors, flawed proofs) or \textit{Minor} (e.g., typos, formatting issues).
+    
+    \item \textbf{Phase 3: Positional Recovery \& Scoring.} For the valid flaws, we map them back to their original sequential position within the  review text. This structural ordering forms the basis for calculating the prioritization score.
+\end{itemize}
+
+\paragraph{Diagnostic Precision Metrics.}
+To quantify the diagnostic capabilities of both human and LLM reviewers, we compute the Flaw Identification metrics against our consensus ground truth. Let $F_{true}^C$ and $F_{true}^M$ be the sets of valid Critical and Minor flaws derived from the consensus, respectively. Let $F_{rev}^C$ and $F_{rev}^M$ denote the corresponding valid flaws successfully recovered by the reviewer under evaluation. We define the Recall metrics as:
+
+\begin{equation}
+    \text{Critical Recall} = \frac{|F_{true}^C \cap F_{rev}^C|}{|F_{true}^C|}, \quad \text{Minor Recall} = \frac{|F_{true}^M \cap F_{rev}^M|}{|F_{true}^M|}
+\end{equation}
+
+These metrics measure the evaluated reviewer's diagnostic coverage while strictly disregarding hallucinated or invalid critiques.
+
+\paragraph{Critique Prioritization Score.}
+To evaluate the strategic ranking of flaws (Phase 3), we formulate the normalized Critique Prioritization Score (nCPS), inspired by the NDCG\citep{NDCG} metric in information retrieval. We assign a severity weight $w_i \in \{2, 1\}$ for Critical and Minor flaws, respectively. Let $p_i$ be the relative position (rank) of the $i$-th valid flaw presented in the review. The discounted score ($CPS$) and its ideal counterpart ($iCPS$, where all Critical flaws strictly precede Minor flaws) are computed to derive the final normalized metric:
+\begin{equation}
+    nCPS = \frac{CPS}{iCPS} \quad \text{where} \quad CPS = \sum_{i=1}^{k} \frac{w_i}{\log_2(p_i + 1)}
+\end{equation}
+An $nCPS$ approaching $1.0$ indicates an optimal review structure where the author's attention is immediately directed to the most fatal methodological flaws.
+
+
+\subsubsection{Multi-Dimensional Constructiveness}
+
+While identifying flaws is fundamental to peer review, a critique's ultimate utility depends on its capacity to help authors improve. We introduce the \textit{Multi-Dimensional Constructiveness} metric to quantify how helpfully feedback is communicated. Grounded in discourse taxonomies like DISAPERE~\citep{kennard-etal-2022-disapere}, our framework systematically decomposes constructiveness into informational and social dimensions.
+
+% \begin{figure}[h]
+%     \centering
+%     \includegraphics[width=1.0\linewidth]{images/constructiveness.png}
+%     \caption{Overall flow of Multi-Dimensional Constructiveness}
+%     \label{fig:Constructiveness}
+% \end{figure}
+
+As illustrated in Figure~\ref{fig:overall_flow}, an LLM judge first atomizes the review into Atomic Review Comments (ARCs), the smallest independent units of critique or suggestion. Each ARC ($c_j$) is then evaluated on a discrete $[0, 2]$ scale across five targeted dimensions:
+\begin{itemize}
+    \item \textbf{Actionability ($D_1$):} Provides specific, implementable guidance over vague opinions.
+    \item \textbf{Specificity ($D_2$):} Pinpoints concrete paper elements (e.g., exact sections, equations).
+    \item \textbf{Justification ($D_3$):} Backs assertions with logical reasoning or empirical evidence.
+    \item \textbf{Solution ($D_4$):} Explicitly proposes improvement paths rather than merely highlighting problems.
+    \item \textbf{Tone ($D_5$):} Rewards professional, encouraging language and penalizes hostility.
+\end{itemize}
+
+To mathematically aggregate these dimensions for a review $R$ containing $n$ ARCs $\{c_1, \ldots, c_n\}$, we first compute the Comment-Level Constructiveness ($CLC(c_j) \in [0, 1]$) by normalizing the sum of its five dimensional scores. The review's overarching Mean Constructiveness Score ($MCS$) is then calculated as the average $CLC$:
+
+\begin{equation}
+    MCS(R) = \frac{1}{n} \sum_{j=1}^{n} CLC(c_j) \quad \text{where} \quad CLC(c_j) = \frac{1}{10} \sum_{k=1}^{5} D_k(c_j)
+\end{equation}
+
+This formulation ensures that to achieve a perfect $MCS$ of $1.0$, a reviewer must consistently deliver specific, well-justified, actionable and professionally toned feedback across all constituent comments.
+
+
+% \subsubsection{Multi-Dimensional Constructiveness}
+
+% While identifying methodological flaws is a fundamental aspect of peer review, the ultimate utility of a critique depends on its capacity to help authors improve their manuscript. We introduce the \textit{Multi-Dimensional Constructiveness} evaluation to quantify \textit{how helpfully} critiques are communicated, a metric that is strictly orthogonal to merely identifying what flaws exist. Grounded in established discourse structure taxonomies such as DISAPERE~\citep{kennard-etal-2022-disapere}, our framework systematically decomposes constructiveness into informational and social aspects.
+
+% % \begin{figure}[h]
+% %     \centering
+% %     \includegraphics[width=1.0\linewidth]{images/constructiveness.png}
+% %     \caption{Overall flow of Multi-Dimensional Constructiveness}
+% %     \label{fig:Constructiveness}
+% % \end{figure}
+
+% As illustrated in Figure \ref{fig:Constructiveness}, the evaluation pipeline operates at a highly granular level. First, the text is atomized into Atomic Review Comments (ARCs), which represent the smallest unit expressing a complete critique, suggestion, or observation. Each ARC is then independently scored on a discrete scale of $0$ to $2$ across five targeted dimensions:
+% \begin{itemize}
+%     \item \textbf{Actionability ($D_1$):} Assesses whether the critique provides specific, implementable guidance rather than non-actionable opinions.
+%     \item \textbf{Specificity ($D_2$):} Evaluates if the comment pinpoints concrete paper elements, such as exact sections, equations, or figures.
+%     \item \textbf{Justification Quality ($D_3$):} Measures whether the reviewer's assertion is backed by logical reasoning or empirical evidence.
+%     \item \textbf{Solution Orientation ($D_4$):} Determines if the reviewer explicitly proposes concrete improvement paths instead of solely highlighting problems.
+%     \item \textbf{Tone \& Professionalism ($D_5$):} Captures the social receptivity of the review, penalizing hostile language while rewarding respectful and encouraging feedback.
+% \end{itemize}
+
+% To mathematically aggregate these dimensions for an individual atomic comment $c_j$, we compute the Comment-Level Constructiveness ($CLC$) by normalizing the sum of its five scores. Let $D_k(c_j) \in \{0, 1, 2\}$ denote the score for dimension $k$. The formulation is defined as:
+% \begin{equation}
+%     CLC(c_j) = \frac{1}{10} \sum_{k=1}^{5} D_k(c_j)
+% \end{equation}
+% where $CLC \in [0, 1]$, with $1.0$ representing a perfectly constructive comment across all informational and social dimensions.
+
+% Finally, to assess the overarching quality of a complete review $R$ consisting of $n$ atomic comments $\{c_1, ..., c_n\}$, we calculate the Mean Constructiveness Score ($MCS$):
+% \begin{equation}
+%     MCS(R) = \frac{1}{n} \sum_{j=1}^{n} CLC(c_j)
+% \end{equation}
+
+\section{Experiment and analysis}
+\label{sec:experiment}
+
+\subsection{Dataset construction}
+\label{subsec:data_selection}
+
+\begin{table}[H]
+\centering
+\caption{Distribution of selected papers across conferences and decision categories.}
+\label{tab:data_selection_stats}
+\scalebox{0.85}{%
+\begin{tblr}{
+  column{1} = {l},
+  column{2} = {c},
+  column{3} = {c},
+  column{4} = {c},
+  column{5} = {c},
+  column{6} = {c},
+  hline{1,8} = {-}{0.08em},
+  hline{2} = {-}{0.05em},
+  hline{7} = {-}{dashed},
+}
+\textbf{Venue (Year)} & \textbf{Oral} & \textbf{Spotlight} & \textbf{Poster} & \textbf{Reject} & \textbf{Total} \\
+ICLR 2024             & 50            & 45                 & 51              & 54              & 200            \\
+ICLR 2025             & 29            & 37                 & 62              & 72              & 200            \\
+ICLR 2026             & 26            & -                  & 80              & 94              & 200            \\
+ICML 2025             & 50            & 39                 & 59              & 52              & 200            \\
+NeurIPS 2025          & 50            & 50                 & 50              & 50              & 200            \\
+\textbf{Total}        & 205  & 171     & 302    & 322    & \textbf{1000}  \\
+\end{tblr}
+}
+\end{table}
+We evaluate PRISM on a stratified benchmark drawn from five major conference splits: \textbf{ICLR 2024}, \textbf{ICLR 2025}, \textbf{ICLR 2026}, \textbf{ICML 2025}, and \textbf{NeurIPS 2025} (Table~\ref{tab:data_selection_stats}). For each venue-year, we construct a representative subset of exactly 200 manuscripts, stratified across their final decision categories: \textit{Reject}, \textit{Poster}, \textit{Spotlight}, and \textit{Oral}. During the sampling process, our primary constraint is to strictly preserve the original score distribution of the full conference pool. As a result, the number of papers within each decision tier organically reflects the natural acceptance dynamics and quality distribution of each specific venue. This approach ensures comprehensive outcome coverage and high-fidelity review-quality diversity, while keeping the benchmark tractable for end-to-end multi-system evaluation.
+
+% \paragraph{Decision-level stratification.}
+% For each conference, we target four primary outcome groups: \textit{Reject}, \textit{Accept (Poster)}, \textit{Accept (Spotlight)}, and \textit{Accept (Oral)}. When all four groups are sufficiently populated, we allocate 50 papers per group. When a group contains fewer than 50 papers, we keep all available papers from that group and redistribute the remaining budget proportionally across the other groups. This design prevents the benchmark from collapsing into a reject-heavy sample while preserving the conference's decision structure.
+
+% \paragraph{Score-distribution preservation.}
+% Within each decision group, we further preserve the distribution of review quality by partitioning papers into reviewer-score tertiles (bottom, middle, top) using the mean human review score for the paper. Sampling within each decision group is then performed proportionally to the tertile frequencies observed in the full conference pool. In effect, each 200-paper subset is a compressed version of the full venue-year distribution rather than a balanced toy sample.
+
+% \paragraph{Reproducibility.}
+% All sampling steps are executed with a fixed random seed. At evaluation time, PRISM operates directly on pipeline artifacts for each paper and reviewer source, including \texttt{task1\_result.json}, \texttt{task2\_result.json}, and \texttt{task3\_result.json}. For any cross-system comparison, metrics are computed on the common-paper intersection for which the required artifacts are available.
+
+\subsection{Reviewer baselines and evaluation setting}
+\label{subsec:baselines_setup}
+
+We compare human reviews against five automated reviewer systems: \textbf{SEA-E}, \textbf{DeepReview}, \textbf{Reviewer2}, \textbf{CycleReviewer}, and \textbf{TreeReview}. These systems span two broad paradigms.
+
+\paragraph{Supervised fine-tuning methods.}
+SEA-E~\cite{yu-etal-2024-automated-SEA} is a structured evaluation model trained to output review components such as summaries, strengths, weaknesses, and questions. CycleReviewer~\cite{cyclereviewer} is optimized through an iterative preference-based training framework in which a reviewer model is progressively refined from win/lose comparisons. DeepReview~\cite{zhu-etal-2025-deepreview} uses a multi-stage reasoning pipeline that explicitly models multi-perspective analysis, and reliability checking before producing a final review.
+
+\paragraph{Prompting-based methods.}
+Reviewer2~\cite{gao2024reviewer2optimizingreviewgeneration} is based on a two-stage rubric-driven process that first generates aspect-specific questions and then answers them to synthesize the final review. TreeReview~\cite{chang-etal-2025-treereview} follows a hierarchical reasoning strategy, decomposing the review into a tree of sub-questions and aggregating leaf-level evidence into a complete critique. In our experiments, prompting-based baselines are executed under a standardized backbone configuration to isolate the effect of the prompting framework rather than confounding it with backbone choice.
+
+\paragraph{Review generation process.}
+Before applying our evaluation framework, we must first generate the corresponding AI reviews. For each of the 1,000 papers in our dataset, we provide the complete textual content—including all sections and tables represented in text form—to all five LLM reviewer baselines. Figures and other visual elements are excluded, as the LLM reviewers considered in this study do not yet reliably support multimodal (vision–language) understanding. Each model then independently generates a complete peer review based on its respective methodology. This process yields a comprehensive corpus of 5,000 automated reviews, which serves as the primary testbed for all subsequent PRISM evaluations.
+
+\paragraph{LLM-as-a-Judge implementation.}
+To compute the diverse evaluation metrics defined in our framework PRISM, we adopt the LLM-as-a-Judge paradigm. We deploy \textbf{Gemini 2.5 Flash Lite} (\texttt{gemini-2.5-flash-lite}) as the core evaluation engine for all metric extraction and scoring tasks. To ensure strict reproducibility and minimize generation variance, we explicitly configure the model parameters by setting the temperature to 0.0 and top-$p$ to 0.95, without utilizing top-$k$ sampling. During the evaluation phase, the model is strictly prompted with our standardized rubrics to systematically extract arguments, verify flaw validity against the ground truth, and compute component scores for both human and automated reviewers equally.
+
+
+\subsection{Result Analysis: LLMs vs Human Baselines}
+
+% Main Result table HERE
+\begin{table}[H]
+\centering
+\caption{Macro-Average Performance Across 5 Conferences compared to Human.}
+\label{tab:main_results}
+\vspace{0.15cm}
+\resizebox{\linewidth}{!}{%
+\begin{tblr}{
+  column{1} = {l},
+  column{2} = {c},
+  column{3} = {c},
+  column{4} = {c},
+  column{5} = {c},
+  column{6} = {c},
+  column{7} = {c},
+  hline{1,9} = {-}{0.08em},
+  hline{3} = {-}{0.05em},
+  hline{4} = {-}{dashed},
+}
+\SetCell[r=2]{l}\textbf{Baselines} & \SetCell[r=2]{c}\textbf{Depth of Analysis} & \SetCell[r=2]{c}\textbf{Novelty Assessment} & \SetCell[c=2]{c}\textbf{Flaw Identification} & & \SetCell[r=2]{c}{\textbf{Prioritization of} \\ \textbf{Major Issue}} & \SetCell[r=2]{c}{\textbf{Constructiveness} \\ \textbf{Score}} \\
+ & & & \textbf{Critical} & \textbf{Minor} & & \\
+\textbf{Human} & $0.494 \pm 0.063$ & $0.787 \pm 0.199$ & $0.343 \pm 0.157$ & $0.281 \pm 0.078$ & $0.973 \pm 0.046$ & $0.566 \pm 0.066$ \\
+CycleReviewer    & $\mathbf{0.484} \pm 0.134$ & $0.784 \pm 0.212$ & $0.240 \pm 0.295$ & $0.186 \pm 0.140$ & $0.971 \pm 0.100$ & $0.527 \pm 0.111$ \\
+DeepReview     & $0.483 \pm 0.135$ & $0.759 \pm 0.209$ & $0.332 \pm 0.298$ & $0.228 \pm 0.147$ & $0.967 \pm 0.072$ & $\mathbf{0.634} \pm 0.086$ \\
+Reviewer2      & $0.377 \pm 0.129$ & $0.787 \pm 0.218$ & $\mathbf{0.591} \pm 0.297$ & $\mathbf{0.459} \pm 0.177$ & $0.975 \pm 0.040$ & $0.575 \pm 0.104$ \\
+SEA            & $0.389 \pm 0.154$ & $\mathbf{0.833} \pm 0.203$ & $0.222 \pm 0.257$ & $0.247 \pm 0.127$ & $\mathbf{0.977} \pm 0.070$ & $0.498 \pm 0.091$ \\
+TreeReview     & $0.359 \pm 0.122$ & $0.811 \pm 0.201$ & $0.272 \pm 0.294$ & $0.332 \pm 0.148$ & $0.972 \pm 0.061$ & $0.485 \pm 0.122$ \\
+\end{tblr}
+}
+\end{table}
+
+
+\begin{figure*}[h]
+    \centering
+    \includegraphics[width=\linewidth]{images/macro_average_metrics.png}
+    \caption{\binh{try to make it more simple, like what different form from the bar chart that you can do? -> remove title, x label.} Macro-average performance profiles of the 5 LLM systems across all 1,000 evaluated papers from 5 conferences. The vertical dashed line represents the Human baseline. Models extending beyond this line demonstrate superhuman performance.}
+    \label{fig:macro_average_metrics}
+\end{figure*}
+
+\subsubsection*{Depth of Analysis}
+
+Table \ref{tab:main_results} and Figure \ref{tab:doa_detailed} summarize the macro-averaged DoA performance across all venues. The human ground-truth establishes the benchmark with the highest overall DoA score ($0.494$). Among the automated systems, \textbf{DeepReview} ($0.483$) and \textbf{CycleReviewer} ($0.484$) closely approximate the human standard. Their high performance is primarily driven by a robust \textit{Premise Ratio} ($\approx 0.60$), meaning they consistently substantiate their claims, successfully compensating for the slight gap in absolute Grounding scores. 
+
+% Conversely, prompting-based baselines like \textbf{TreeReview} falter significantly ($DoA = 0.359$). A granular look at its aspect distribution reveals a critical heuristic trap: TreeReview disproportionately allocates its analytical effort to surface-level \textit{Clarity} issues ($\sim 24\%$ of its critiques), effectively diluting its focus on methodological soundness. DeepReview successfully mitigates this bias, mirroring human behavior by concentrating over $50\%$ of its grounded premises strictly on \textit{Methodology}.
+
+% As presented in Table \ref{tab:main_results} and visually corroborated by Figure \ref{fig:macro_average_metrics}, the macro-averaged results across all five conference venues reveal a discernible gap in the Depth of Analysis between human experts and automated baselines. Human reviewers consistently set the benchmark, achieving the highest overall DoA score of 0.494, which underscores their capacity for profound, well-grounded critiques. Among the evaluated LLM systems, DeepReview ($0.485$) and CycleReviewer ($0.463$) emerge as the strongest performers. Their scores closely approximate the human standard, demonstrating a sophisticated capability to emulate human-level analytical depth. Conversely, TreeReview yields the lowest performance ($0.359$), highlighting a significant shortfall in its ability to substantiate complex arguments compared to both human experts and leading LLM pipelines.
+
+% Table for Premise Ratio, Premise Grounding Score, Ratio of all 4 aspect.
+\begin{table}[H]
+\centering
+\caption{Detailed Depth of Analysis Metrics and Aspect Distributions across 5 Conferences.}
+\label{tab:doa_detailed}
+\vspace{0.15cm}
+\resizebox{\linewidth}{!}{%
+\begin{tblr}{
+  column{1} = {l},
+  column{2-11} = {c},
+  hline{1,9} = {-}{0.08em},
+  hline{3} = {-}{0.05em},
+  hline{4} = {-}{dashed},
+}
+\SetCell[r=2]{l}\textbf{Baseline} & \SetCell[c=2]{c}\textbf{Core Metrics} & & \SetCell[c=4]{c}\textbf{Aspect Distribution (All Arguments)} & & & & \SetCell[c=4]{c}\textbf{Aspect Distribution (Premises Only)} & & & \\
+ & \textbf{Premise Ratio} & \textbf{Grounding} & \textbf{Novelty} & \textbf{Method.} & \textbf{Exper.} & \textbf{Clarity} & \textbf{Novelty} & \textbf{Method.} & \textbf{Exper.} & \textbf{Clarity} \\
+\textbf{Human} & $0.567 \pm 0.092$ & $0.475 \pm 0.065$ & $0.133 \pm 0.064$ & $0.446 \pm 0.106$ & $0.300 \pm 0.105$ & $0.121 \pm 0.066$ & $0.102 \pm 0.069$ & $0.508 \pm 0.124$ & $0.291 \pm 0.117$ & $0.093 \pm 0.069$ \\
+CycleReviewer & $\mathbf{0.614} \pm 0.186$ & $0.438 \pm 0.136$ & $0.121 \pm 0.113$ & $0.465 \pm 0.193$ & $0.292 \pm 0.159$ & $0.123 \pm 0.103$ & $0.072 \pm 0.109$ & $0.520 \pm 0.218$ & $0.273 \pm 0.177$ & $0.128 \pm 0.131$ \\
+DeepReview & $0.596 \pm 0.177$ & $0.444 \pm 0.137$ & $0.114 \pm 0.116$ & $\mathbf{0.510} \pm 0.193$ & $\mathbf{0.295} \pm 0.167$ & $0.081 \pm 0.101$ & $0.071 \pm 0.121$ & $\mathbf{0.565} \pm 0.223$ & $0.289 \pm 0.193$ & $0.069 \pm 0.108$ \\
+Reviewer2 & $0.398 \pm 0.181$ & $0.431 \pm 0.141$ & $0.125 \pm 0.077$ & $0.472 \pm 0.142$ & $0.294 \pm 0.113$ & $0.109 \pm 0.074$ & $0.089 \pm 0.100$ & $0.522 \pm 0.186$ & $\mathbf{0.311} \pm 0.166$ & $0.075 \pm 0.085$ \\
+SEA & $0.381 \pm 0.209$ & $\mathbf{0.462} \pm 0.126$ & $0.214 \pm 0.100$ & $0.437 \pm 0.137$ & $0.226 \pm 0.106$ & $0.123 \pm 0.073$ & $0.055 \pm 0.093$ & $0.532 \pm 0.233$ & $0.252 \pm 0.192$ & $0.110 \pm 0.119$ \\
+TreeReview & $0.333 \pm 0.148$ & $0.450 \pm 0.114$ & $\mathbf{0.231} \pm 0.083$ & $0.338 \pm 0.106$ & $0.190 \pm 0.086$ & $\mathbf{0.240} \pm 0.086$ & $\mathbf{0.124} \pm 0.129$ & $0.445 \pm 0.198$ & $0.197 \pm 0.154$ & $\mathbf{0.228} \pm 0.178$ \\
+\end{tblr}
+}
+\end{table}
+
+Table \ref{tab:doa_detailed} reveals that while Grounding scores remain consistent across humans and LLMs ($0.431$--$0.475$), the DoA disparity is primarily driven by the Premise Ratio. While baselines like TreeReview fall short, CycleReviewer ($0.614$) and DeepReview ($0.596$) successfully close the DoA gap by matching or exceeding the human baseline ($0.567$) in consistently substantiating their claims. Furthermore, aspect distributions show that while all reviewers prioritize technical dimensions, LLMs generally over-index on surface-level \textit{Clarity}. TreeReview exemplifies this heuristic trap, disproportionately allocating $\sim 24\%$ of its effort to formatting issues. DeepReview best mitigates this bias, closely mirroring human behavior by dedicating $56.5\%$ of its grounded premises strictly to \textit{Methodology}.
+
+
+
+
+\subsubsection*{Novelty Assessment}
+
+In contrast to the human-dominated Depth of Analysis, Novelty Assessment yields uniformly high evidence-grounding scores across automated baselines. As shown in Table~\ref{tab:main_results}, all automated systems operate within the $0.750$ to $0.830$ range, meaning that many of their extracted novelty claims can be matched to supportive prior-work evidence under the PRISM retrieval-and-verification pipeline. Importantly, this metric does not certify the manuscript's objective novelty or full human-level agreement; it measures how well the claims a reviewer chose to make are grounded in retrieved literature. Accordingly, a review can score highly on Novelty Assessment while still differing from human reviewers in claim selection, evidence choice, or calibration. Within this evidence-grounding perspective, \textbf{SEA} achieves the highest macro-average score of $\mathbf{0.833}$, slightly above the human baseline ($0.787$), suggesting that structured prompting helps models articulate novelty claims that are retrievably justifiable.
+
+
+\subsubsection*{Flaw Identification \& Prioritization }
+
+As presented in Table \ref{tab:main_results}, evaluating both diagnostic precision and structural organization reveals a compelling insight: while baselines diverge drastically in their flaw generation volume, they exhibit a universal proficiency in prioritizing them. Specifically, \textbf{Reviewer2} acts as an exhaustive "flaw scanner," achieving the highest recall for both \textit{Critical} ($0.591$) and \textit{Minor} ($0.459$) issues. Conversely, the \textbf{Human} ground-truth and \textbf{DeepReview} demonstrate a conservative, focused diagnostic behavior, selectively surfacing a narrower set of targeted vulnerabilities. Remarkably, despite this stark variance in diagnostic verbosity, the \textit{Prioritization} metric reveals a consistent high-performance plateau ($\approx 0.97$) across all sources. This indicates that current LLMs possess a robust intrinsic capacity to structurally rank severe methodological flaws ahead of minor anomalies, effectively matching human organizational efficiency regardless of their underlying generation style.
+
+
+
+\subsubsection*{Multi-dimensional Constructiveness}
+
+The Multi-Dimensional Constructiveness Score evaluation reveals that LLMs can emulate, and in some cases exceed, the professional and supportive tone expected in academic peer review. While human reviewers establish a solid constructiveness baseline of $0.566$, \textbf{DeepReview} significantly outperforms both human experts and other LLMs, achieving the highest score of $\mathbf{0.634}$. This suggests that DeepReview's multi-stage reasoning pipeline is exceptionally effective at not only identifying weaknesses but also formulating specific, actionable and professionally communicated suggestions for author improvement.
+
+\begin{table}[H]
+\centering
+\caption{Detailed Constructiveness Sub-dimensions (D1-D5) across 5 Conferences evaluated on a raw scale of $[0, 2]$.}
+\label{tab:constructiveness_detailed}
+\vspace{0.15cm}
+\resizebox{\linewidth}{!}{%
+\begin{tblr}{
+  column{1} = {l},
+  column{2-6} = {c},
+  hline{1,8} = {-}{0.08em},
+  hline{2} = {-}{0.05em},
+  hline{3} = {-}{dashed},
+}
+\textbf{System} & {\textbf{D1:} \\ \textbf{Actionability}} & {\textbf{D2:} \\ \textbf{Specificity}} & {\textbf{D3:} \\ \textbf{Justification}} & {\textbf{D4:} \\ \textbf{Solution}} & {\textbf{D5:} \\ \textbf{Tone}} \\
+\textbf{Human}      & $1.105 \pm 0.411$ & $1.725 \pm 0.260$ & $0.759 \pm 0.465$ & $0.470 \pm 0.350$ & $1.589 \pm 0.346$ \\
+CycleReviewer         & $1.328 \pm 0.492$ & $\mathbf{1.897} \pm 0.206$ & $0.325 \pm 0.434$ & $0.401 \pm 0.385$ & $1.321 \pm 0.410$ \\
+DeepReview          & $\mathbf{1.414} \pm 0.294$ & $1.831 \pm 0.201$ & $0.580 \pm 0.369$ & $\mathbf{0.784} \pm 0.290$ & $\mathbf{1.726} \pm 0.286$ \\
+Reviewer2           & $1.178 \pm 0.324$ & $1.784 \pm 0.252$ & $\mathbf{0.939} \pm 0.429$ & $0.266 \pm 0.248$ & $1.586 \pm 0.441$ \\
+SEA                 & $0.909 \pm 0.384$ & $1.651 \pm 0.252$ & $0.478 \pm 0.413$ & $0.375 \pm 0.273$ & $1.593 \pm 0.245$ \\
+TreeReview          & $1.045 \pm 0.276$ & $1.532 \pm 0.353$ & $0.639 \pm 0.463$ & $0.357 \pm 0.345$ & $1.278 \pm 0.575$ \\
+\end{tblr}
+}
+\end{table}
+
+Table \ref{tab:constructiveness_detailed} provides a granular decomposition of constructiveness into its five core dimensions (D1-D5). The data reveals an intriguing behavioral divergence between human experts and LLMs. While both humans ($1.725$) and top LLMs like \textbf{CycleReviewer} ($1.897$) excel at \textit{Specificity} (D2), successfully pinpointing exact elements within the manuscript, human reviewers exhibit a critical shortfall in proposing actual improvements, reflected by a surprisingly low \textit{Solution} score (D4 = $0.470$).In stark contrast, DeepReview establishes a new standard for constructive feedback. It significantly outperforms the human baseline in both \textit{Actionability} (D1 = $1.414$) and \textit{Solution} (D4 = $0.784$), demonstrating that it does not merely flag problems, but proactively formulates explicit, implementable fixes for the authors. While Reviewer2 scores artificially high on \textit{Justification} (D3 = $0.939$) due to its highly verbose generation style, its dismal solution rate (D4 = $0.266$) renders its critiques largely unactionable. Finally, regarding \textit{Tone} (D5), LLMs generally maintain a neutral-to-encouraging stance, with DeepReview ($1.726$) proving to be the most highly professional, successfully avoiding the dismissive hostility occasionally present in human peer reviews.
+
+
+% Table for all 5 dimensions score of constructiveness
+
+% \paragraph{Evaluation protocol.}
+% Every review source---human or automated---is passed through the same PRISM dimension-specific pipelines. For the novelty-assessment dimension, this means each review is processed by the same three-stage extraction, retrieval, and claim--evidence verification workflow. We therefore evaluate not only end-to-end alignment with human judgments, but also where different reviewer systems diverge inside the pipeline.
+
+% \subsection{Novelty-assessment benchmark protocol}
+% \label{subsec:novelty_benchmark_protocol}
+
+% Our novelty benchmark is designed to answer three questions: (i) how closely automated reviewer systems align with human novelty judgments; (ii) whether disagreement is driven primarily by extraction, retrieval, or verification; and (iii) how sensitive final conclusions are to the Task~3 aggregation rule.
+
+% \paragraph{Phase 1: extraction agreement.}
+% At the extraction stage, we compare the claim sets and paper anchors generated from each review source. We report claim-count statistics, pairwise claim overlap, core-task similarity, and stance-distribution divergence. These metrics test whether different reviewer systems identify the same novelty issues and characterize them in a similar way.
+
+% \paragraph{Phase 2: retrieval agreement.}
+% At the retrieval stage, we compare the prior-work candidate pools induced by each review source. We measure candidate-pool overlap with Jaccard@K and rank consistency with Spearman correlation. These metrics capture whether different review sources lead the system toward similar evidence pools or toward fundamentally different slices of the literature.
+
+% \paragraph{Phase 3: verification agreement.}
+% At the verification stage, we compare the aggregated claim-level novelty labels and scores. At the claim level, we report weighted Cohen's $\kappa$ as the primary metric, together with macro-F1 and best-evidence overlap. At the paper level, we report pairwise agreement and multi-rater agreement to quantify whether reviewer systems induce comparable overall novelty assessments after aggregation.
+
+% \paragraph{Coverage and ablation.}
+% In addition to agreement, we analyze process reliability through claim-attempt coverage, claim-success coverage, evidence coverage, decisive coverage, pair-completion rate, and average evidence per claim. We also run an aggregation-policy ablation comparing \texttt{max}, \texttt{mean}, \texttt{weighted}, and \texttt{top3\_relevance} to determine whether headline novelty statistics are robust to the choice of aggregation rule.
+
+% \subsection{Main results: automated reviewers vs. humans}
+% \label{subsec:main_results}
+
+% Across the five conference subsets, the strongest human-aligned system depends on the metric. \textbf{SEA} achieves the best mean claim-level weighted $\kappa$ with human labels ($0.2217$), whereas \textbf{DeepReview} achieves the best macro-F1 ($0.3323$), the highest best-evidence overlap ($0.4140$), and the smallest cross-conference variation in weighted $\kappa$ (standard deviation $0.0303$). Reviewer2 is the weakest overall on weighted agreement ($0.1166$), while CycleReviewer and Tree occupy an intermediate regime.
+
+% This result reveals an important trade-off. Agreement with humans is not one-dimensional: the system that best matches human ordinal labels is not the same system that best matches human claim boundaries or supporting evidence. In other words, different automated reviewers succeed on different parts of the novelty-assessment problem.
+
+% \paragraph{Conference heterogeneity.}
+% Performance is not uniform across venues. SEA performs especially strongly on \textbf{ICML 2025}, where it reaches weighted $\kappa=0.3875$ and macro-F1 $=0.4074$, whereas DeepReview attains the highest weighted $\kappa$ in four of the five conference splits. Macro-F1 winners are distributed across multiple systems rather than concentrated in a single dominant model. This variation shows that novelty assessment depends not only on reviewer quality but also on the conference-specific distribution of paper types, novelty styles, and review conventions.
+
+% \paragraph{Multi-rater agreement.}
+% Even at the paper level, agreement remains modest. Across conferences, Fleiss' $\kappa$ ranges from $0.1376$ to $0.1753$ and Krippendorff's ordinal $\alpha$ ranges from $0.2786$ to $0.3793$. Thus, automated reviewers do not collapse to a single consensus style, and even the broader family of human and automated reviewers exhibits only limited agreement on novelty judgments.
+
+% \subsection{Stage-wise analysis}
+% \label{subsec:stagewise_analysis}
+
+% A key advantage of PRISM is that it localizes disagreement. The stage-wise results show that divergence does not arise solely from the final judge.
+
+% \paragraph{Extraction stage.}
+% DeepReview attains the highest extraction similarity to human reviews, with claim overlap $0.2044$ and core-task similarity $0.7332$. Reviewer2 has the closest stance distribution to human reviews (JSD $0.0150$), yet this advantage does not translate into the best downstream verification agreement. Thus, producing human-like stance frequencies is not sufficient for human-like novelty judgments.
+
+% \paragraph{Retrieval stage.}
+% DeepReview also yields the strongest non-trivial retrieval alignment with humans, reaching Jaccard@30 $=0.3579$ and Spearman $=0.7515$. However, some configurations show that retrieval agreement can be artificially inflated when Task~2 artifacts are shared across systems. In particular, near-perfect retrieval overlap for Tree under shared-Task-2 settings should be interpreted as a configuration artifact rather than an intrinsic retrieval advantage. This motivates careful separation between independent evidence discovery and downstream evidence use.
+
+% \paragraph{Verification stage.}
+% The strongest claim-level agreement still remains modest even after controlling for upstream retrieval. This indicates that automated reviewers often identify similar papers and roughly similar problem statements, but still disagree with humans on whether those papers actually support a novelty criticism. In practice, the hardest part of novelty assessment is therefore not merely finding related work; it is deciding how that work bears on the reviewer's claim.
+
+% \subsection{Coverage, decisiveness, and aggregation sensitivity}
+% \label{subsec:coverage_ablation}
+
+% Coverage statistics show that PRISM processes the vast majority of extracted claims successfully. Across systems, claim-success coverage lies between $0.9588$ and $0.9741$, and pair-failure is effectively zero in the reported benchmark runs. However, decisive coverage is substantially lower, ranging from $0.5939$ to $0.6615$. SEA has the smallest success-to-decisive gap ($0.3070$), meaning it converts processable claims into strong evidence-backed decisions more often than the other automated systems.
+
+% This gap between coverage and decisiveness is scientifically important. A novelty-assessment pipeline can appear robust because it rarely crashes or drops claims, while still producing weakly resolved conclusions for a substantial fraction of the benchmark. Our results therefore separate \emph{can the system process the claim?} from \emph{can the system resolve the claim decisively?}
+
+% Aggregation-policy ablations show that this distinction matters quantitatively. Using \texttt{max} instead of \texttt{top3\_relevance} systematically inflates support-oriented outcomes: average uplift is $+0.161$ on normalized score (NS), $+0.351$ on support rate (SR), and $+0.351$ on strict support rate (SSR). This confirms that aggregation is a first-order methodological choice rather than a cosmetic reporting decision. We therefore use \texttt{top3\_relevance} as the default because it is more conservative and more faithful to the evidence ranking induced by retrieval.
+
+% \subsection{Takeaways for reviewer evaluation}
+% \label{subsec:takeaways}
+
+% The experimental evidence supports three conclusions. First, current automated reviewer systems align with human novelty judgments only weakly to moderately, even under a shared evaluation pipeline. Second, disagreement is distributed across all three stages of the novelty pipeline: claim extraction, evidence retrieval, and claim--evidence verification each contribute to the final gap. Third, the choice of aggregation policy substantially changes reported novelty-support rates, making conservative, relevance-aware aggregation essential for trustworthy benchmarking.
+
+% Taken together, these findings show that evaluating LLM peer reviewers requires more than a fluent text comparison or a single holistic quality score. Novelty assessment is a structured, evidence-dependent capability, and PRISM exposes both the strengths and the systematic blind spots of current automated reviewers on this dimension.
+
+\section{Conclusion \& Future Work}
+\label{sec:conclusion   }
+
+Across the rigorous evaluation of four core dimensions—Depth of Analysis, Novelty Assessment, Flaw Identification \& Prioritization, and Multi-Dimensional Constructiveness—our framework reveals a nuanced paradigm regarding the applicability of Large Language Models (LLMs) in automated peer review. The comparative analysis between human experts and automated baselines demonstrates that LLMs are not uniform replacements for human reviewers, but rather possess a distinct, highly polarized set of analytical capabilities.
+
+% \section{Conclusion}
+% \label{sec:conclusion}
+
+
+% \section*{Limitations}
+
+\bibliographystyle{plain}
+\bibliography{MAIN_REFERENCES}
+
+\newpage
+\input{sections/checklist}
+
+\newpage
+\input{sections/appendix}
+
+
+
+
+
+
+\end{document}

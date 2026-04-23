@@ -91,7 +91,9 @@ def load_benchmarks(bench_dir: Path) -> Dict[str, Dict]:
     data = {}
     for conf in CONFERENCES:
         candidates = [
+            bench_dir / f"benchmark_{conf}_6models_p123_shared.json",
             bench_dir / f"benchmark_{conf}_6models.json",
+            bench_dir / f"benchmark_{conf}_6models_p13.json",
             bench_dir / f"benchmark_{conf}.json",
         ]
         for p in candidates:
@@ -398,7 +400,8 @@ def fig_multi_rater(benchmarks: Dict[str, Dict], out_dir: Path):
     ax.set_ylabel("Agreement Score")
     ax.set_title("Phase 3: Multi-Rater Agreement Across Conferences")
     ax.legend()
-    ax.set_ylim(0, max(max(fleiss_vals), max(kripp_vals)) * 1.3)
+    y_max = max(max(fleiss_vals), max(kripp_vals), 0.05)
+    ax.set_ylim(0, y_max * 1.3)
     ax.axhline(y=0.2, color="gray", linestyle="--", alpha=0.5, label="Slight agreement")
     ax.axhline(y=0.4, color="gray", linestyle=":", alpha=0.5, label="Fair agreement")
     fig.tight_layout()
@@ -751,7 +754,8 @@ def fig_claim_confusion_matrices(benchmarks: Dict[str, Dict], out_dir: Path):
                     mat[i, j] += row.get(pred_lbl, 0)
 
         row_sums = mat.sum(axis=1, keepdims=True)
-        mat_norm = np.divide(mat, row_sums, where=row_sums > 0)
+        mat_norm = np.zeros_like(mat, dtype=float)
+        np.divide(mat, row_sums, out=mat_norm, where=row_sums > 0)
 
         im = ax.imshow(mat_norm, cmap="Blues", vmin=0, vmax=1, aspect="auto")
         ax.set_xticks(range(n_labels))

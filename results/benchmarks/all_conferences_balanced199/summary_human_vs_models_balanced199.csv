@@ -1,0 +1,6 @@
+model,claim_weighted_kappa_mean,claim_macro_f1_mean,best_evidence_jaccard_mean,n_aligned_claims_total
+sea,0.2217,0.3192,0.3827,2461
+deepreview,0.2102,0.3323,0.414,3952
+reviewer2,0.1166,0.2932,0.3771,2833
+cyclereview,0.1521,0.3308,0.3704,3453
+tree,0.1585,0.3283,0.3673,3235
