@@ -1,5 +1,5 @@
 # Fdb version 4
-["lualatex"] 1776877033.08498 "/home/thanhkt/code/vinuni/novelty_assessment/docs/paper/main.tex" "main.pdf" "main" 1776877033.40153 2
+["lualatex"] 1777258226.97312 "/home/thanhkt/code/vinuni/novelty_assessment/docs/paper/main.tex" "main.pdf" "main" 1777258227.21757 2
   "/home/thanhkt/.TinyTeX/texmf-dist/tex/generic/unicode-data/CaseFolding.txt" 1758919076 87539 6b7075ab2647623eab0e52d7dfa4ffbb ""
   "/home/thanhkt/.TinyTeX/texmf-dist/tex/generic/unicode-data/PropList.txt" 1758919076 145465 d1c4ecf7da205e937fd56b7a5bb2e6d6 ""
   "/home/thanhkt/.TinyTeX/texmf-dist/tex/generic/unicode-data/ScriptExtensions.txt" 1758919076 20707 e746270daafaa94f2d5d1a9b0a3e442d ""
@@ -59,9 +59,9 @@
   "/home/thanhkt/.TinyTeX/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-regular.luc" 1776085725.95 127326 b4ddf15171a65abe0920f79efc89173e ""
   "/home/thanhkt/.TinyTeX/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz" 1776085725.816 129027 5d64cbfa0edd250bed1863f489d1d157 ""
   "/home/thanhkt/.TinyTeX/texmf-var/web2c/luahbtex/lualatex.fmt" 1772445954 5655063 88da8e8eb74a9c9a063d34a4513b85a2 ""
-  "/home/thanhkt/code/vinuni/novelty_assessment/docs/paper/main.tex" 1776877033.00739 76128 72106168e4d81044192b784fe642a090 ""
+  "/home/thanhkt/code/vinuni/novelty_assessment/docs/paper/main.tex" 1777258226.89208 91312 140cd87780887e922b4191a52f97b46f ""
   "main.aux" 1776877025.08449 32 3985256e7290058c681f74d7a3565a19 "lualatex"
-  "main.tex" 1776877033.00739 76128 72106168e4d81044192b784fe642a090 ""
+  "main.tex" 1777258226.89208 91312 140cd87780887e922b4191a52f97b46f ""
   "neurips_2026.sty" 0 -1 0 ""
   (generated)
   "main.aux"
