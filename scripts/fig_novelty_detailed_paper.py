@@ -142,7 +142,7 @@ def create_figure(benchmarks: Dict[str, Dict], out_path: Path):
                     txt_x, yi, f"{val:.0f}%",
                     ha="center", va="center",
                     fontsize=7.5, fontweight="bold",
-                    color="white" if color != "#7f7f7f" else "white",
+                    color="white" if color != "#7f7f7f" else "black",
                 )
             left += val
 
@@ -216,7 +216,7 @@ def create_figure(benchmarks: Dict[str, Dict], out_path: Path):
                     txt_x, yi, f"{val:.0f}%",
                     ha="center", va="center",
                     fontsize=7.5, fontweight="bold",
-                    color="white" if color != "#7f7f7f" else "white",
+                    color="white" if color != "#7f7f7f" else "black",
                 )
             left += val
 
